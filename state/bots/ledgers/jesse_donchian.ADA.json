@@ -1,0 +1,85 @@
+{
+"agent_id": "jesse_donchian.ADA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4553.308622536973
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-31T04:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 40379.872961493485,
+"price": 0.12258582400000001,
+"mid": 0.12239,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.907348242811948,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2027-01-02T08:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -40379.872961493485,
+"price": 0.11211033599999999,
+"mid": 0.11229,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.317502813375873
+},
+"fees_eur": 11.317502813375873,
+"spread_cost_eur": 7.2548094957541664,
+"value_eur": 4527.001125350349,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 23.692502813375874,
+"spread_slippage": 15.162157738566115
+},
+"realized": [
+{
+"ts": "2027-01-02T08:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 40379.872961493485,
+"pnl": -422.99887464965025,
+"ccy": "EUR",
+"pnl_eur": -422.99887464965025
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2027-01-02T12:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"ADA_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

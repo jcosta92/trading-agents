@@ -1,0 +1,133 @@
+{
+"agent_id": "ema800_cross.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4666.932935508054
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-21T16:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 51.17462248196692,
+"price": 96.72763099999999,
+"mid": 96.631,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054327,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-22T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -51.17462248196692,
+"price": 95.113791,
+"mid": 95.209,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.168530868134258
+},
+"fees_eur": 12.168530868134258,
+"spread_cost_eur": 4.872284631885434,
+"value_eur": 4867.412347253703,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-31T13:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 82.12026791105129,
+"price": 58.98592699999999,
+"mid": 58.927,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.109850320554283
+},
+"fees_eur": 12.109850320554283,
+"spread_cost_eur": 4.839101027193695,
+"value_eur": 4843.940128221713,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-31T16:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -82.12026791105129,
+"price": 56.52342,
+"mid": 56.58,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.604295984122187
+},
+"fees_eur": 11.604295984122187,
+"spread_cost_eur": 4.646364758407015,
+"value_eur": 4641.718393648875,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+}
+],
+"costs": {
+"commissions": 48.25767717281073,
+"spread_slippage": 19.30280536254047
+},
+"realized": [
+{
+"ts": "2026-10-22T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 51.17462248196692,
+"pnl": -82.58765274629657,
+"ccy": "EUR",
+"pnl_eur": -82.58765274629657
+},
+{
+"ts": "2026-12-31T16:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 82.12026791105129,
+"pnl": -202.2217345728382,
+"ccy": "EUR",
+"pnl_eur": -202.2217345728382
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2027-01-02T17:00:00+00:00",
+"order_seq": 13,
+"open_buy_fees": {
+"SOL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

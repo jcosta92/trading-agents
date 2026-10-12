@@ -1,0 +1,131 @@
+{
+"agent_id": "hmm_regime.XRP",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 25.570901331245864
+},
+"positions": {
+"XRP_SPOT": {
+"inst_id": "XRP_SPOT",
+"qty": 4472.595608237758,
+"avg_price": 0.7521684169999999,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-27T00:00:00+00:00",
+"last_mark": 0.693353
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-14T00:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": 4057.580859471368,
+"price": 1.2199387199999998,
+"mid": 1.21872,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054071,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-15T00:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": -4057.580859471368,
+"price": 0.83027889,
+"mid": 0.83111,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 8.422309330217834
+},
+"fees_eur": 8.422309330217834,
+"spread_cost_eur": 3.372296028115345,
+"value_eur": 3368.9237320871334,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-27T00:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": 4472.595608237758,
+"price": 0.7521684169999999,
+"mid": 0.751417,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 8.410362896323365
+},
+"fees_eur": 8.410362896323365,
+"spread_cost_eur": 3.360784374154838,
+"value_eur": 3364.145158529346,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+}
+],
+"costs": {
+"commissions": 29.2076722265412,
+"spread_slippage": 11.678135347324254
+},
+"realized": [
+{
+"ts": "2026-11-15T00:00:00+00:00",
+"inst": "XRP_SPOT",
+"qty": 4057.580859471368,
+"pnl": -1581.0762679128663,
+"ccy": "EUR",
+"pnl_eur": -1581.0762679128663
+}
+],
+"meta": {
+"state": {
+"pos": {
+"XRP_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 0.75216842,
+"entry_ts": "2026-12-27T00:00:00+00:00",
+"hi": 0.757277,
+"bars": 6,
+"hic": 0.75216842
+}
+}
+},
+"orders": [],
+"order_seq": 3,
+"last_ts": "2027-01-01T00:00:00+00:00",
+"open_buy_fees": {
+"XRP_SPOT": 8.410362896323365
+}
+},
+"halted": false,
+"halt_reason": null
+}

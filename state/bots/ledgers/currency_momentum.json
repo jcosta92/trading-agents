@@ -1,0 +1,174 @@
+{
+"agent_id": "currency_momentum",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": -0.053751236086398535,
+"USD": -4.385380947269368e-15
+},
+"positions": {
+"FXB": {
+"inst_id": "FXB",
+"qty": 20.96134619835072,
+"avg_price": 128.88441732788084,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-10-30T19:55:00+00:00",
+"last_mark": 121.91000366210938
+},
+"FXA": {
+"inst_id": "FXA",
+"qty": 40.420081714009655,
+"avg_price": 65.76286835861205,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-12-01T14:30:00+00:00",
+"last_mark": 64.20999908447266
+},
+"FXY": {
+"inst_id": "FXY",
+"qty": 1.7707598063475427,
+"avg_price": 56.23310433197021,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-12-31T20:55:00+00:00",
+"last_mark": 56.20500183105469
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-30T19:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 2463.6193081508127,
+"amount_to": 2702.0080303742966,
+"rate": 1.0970927476882935,
+"fee_rate": 0.0003,
+"fee_eur": 0.7390857924451666,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-30T19:55:00+00:00",
+"inst": "FXB",
+"kind": "stock",
+"qty": 20.96134619835072,
+"price": 128.88441732788084,
+"mid": 128.82000732421875,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4171391918733173
+},
+"fees_eur": 0.3802223583669474,
+"spread_cost_eur": 1.2306346826582975,
+"value_eur": 2462.5000000000005,
+"eur_rate": 1.0970927476882935,
+"reason": "wb:buy (rebalance)",
+"seq": 2
+},
+{
+"type": "fx",
+"ts": "2026-12-01T14:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 2441.6114598736413,
+"amount_to": 2658.6199783244892,
+"rate": 1.0892059803009033,
+"fee_rate": 0.0003,
+"fee_eur": 0.7324834379624008,
+"reason": "FX for stock purchase",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-01T14:30:00+00:00",
+"inst": "FXA",
+"kind": "stock",
+"qty": 40.420081714009655,
+"price": 65.76286835861205,
+"mid": 65.7300033569336,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4794655217299729
+},
+"fees_eur": 0.44019729087193965,
+"spread_cost_eur": 1.2196095847797352,
+"value_eur": 2440.438779144807,
+"eur_rate": 1.0892059803009033,
+"reason": "wb:buy (rebalance)",
+"seq": 4
+},
+{
+"type": "fx",
+"ts": "2026-12-31T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 94.82298321163246,
+"amount_to": 99.93099268086027,
+"rate": 1.054185152053833,
+"fee_rate": 0.0003,
+"fee_eur": 0.028446894963494174,
+"reason": "FX for stock purchase",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-31T20:55:00+00:00",
+"inst": "FXY",
+"kind": "stock",
+"qty": 1.7707598063475427,
+"price": 56.23310433197021,
+"mid": 56.20500183105469,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.35567174365973114
+},
+"fees_eur": 0.3373902041465752,
+"spread_cost_eur": 0.047204970570968355,
+"value_eur": 94.45714611252257,
+"eur_rate": 1.054185152053833,
+"reason": "wb:buy (rebalance)",
+"seq": 6
+}
+],
+"costs": {
+"fx": 1.5000161253710615,
+"commissions": 1.1578098533854624,
+"spread_slippage": 2.497449238009001
+},
+"realized": [],
+"meta": {
+"state": {
+"done_day": "2026-12-31",
+"last_target": {
+"FXY": 0.4925
+},
+"started": true
+},
+"last_ts": "2026-12-31T20:55:00+00:00",
+"order_seq": 3,
+"orders": [],
+"open_buy_fees": {
+"FXB": 0.4171391918733173,
+"FXA": 0.4794655217299729,
+"FXY": 0.35567174365973114
+}
+},
+"halted": false,
+"halt_reason": null
+}

@@ -1,0 +1,181 @@
+{
+"agent_id": "tasc_cybernetic_dual_roc.BTC",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 3939.671834742746
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-23T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": 0.06826999084975244,
+"price": 72506.235,
+"mid": 72470.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.4737631184408193,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-24T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": -0.06826999084975244,
+"price": 72398.7825,
+"mid": 72435.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.356660547020542
+},
+"fees_eur": 12.356660547020542,
+"spread_cost_eur": 2.4725683936008296,
+"value_eur": 4942.664218808217,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-25T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": 0.09016499147122302,
+"price": 54547.259999999995,
+"mid": 54520.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.29563308169646
+},
+"fees_eur": 12.29563308169646,
+"spread_cost_eur": 2.457897667505067,
+"value_eur": 4918.253232678584,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": -0.09016499147122302,
+"price": 42047.965500000006,
+"mid": 42069.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.47813612672445
+},
+"fees_eur": 9.47813612672445,
+"spread_cost_eur": 1.8965755131009263,
+"value_eur": 3791.2544506897802,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-12T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": 0.08677762675513909,
+"price": 43570.7745,
+"mid": 43549.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.45242101748333
+},
+"fees_eur": 9.45242101748333,
+"spread_cost_eur": 1.8895394337797355,
+"value_eur": 3780.968406993332,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-30T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": -0.08677762675513909,
+"price": 45181.398,
+"mid": 45204.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.80183622979847
+},
+"fees_eur": 9.80183622979847,
+"spread_cost_eur": 1.9613479199195627,
+"value_eur": 3920.734491919388,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 6
+}
+],
+"costs": {
+"commissions": 65.75968700272325,
+"spread_slippage": 13.15169204634694
+},
+"realized": [
+{
+"ts": "2026-10-24T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"qty": 0.06826999084975244,
+"pnl": -7.335781191782984,
+"ccy": "EUR",
+"pnl_eur": -7.335781191782984
+},
+{
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"qty": 0.09016499147122302,
+"pnl": -1126.9987819888038,
+"ccy": "EUR",
+"pnl_eur": -1126.9987819888038
+},
+{
+"ts": "2026-12-30T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"qty": 0.08677762675513909,
+"pnl": 139.7660849260559,
+"ccy": "EUR",
+"pnl_eur": 139.7660849260559
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2027-01-01T00:00:00+00:00",
+"order_seq": 6,
+"open_buy_fees": {
+"BTC_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

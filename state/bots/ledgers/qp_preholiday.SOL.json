@@ -1,0 +1,85 @@
+{
+"agent_id": "qp_preholiday.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4885.268248084387
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-25T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 86.44898683708516,
+"price": 57.259201999999995,
+"mid": 57.202,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054655,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-29T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -86.44898683708516,
+"price": 56.215728,
+"mid": 56.272,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.1494818247729
+},
+"fees_eur": 12.1494818247729,
+"spread_cost_eur": 4.864657387296446,
+"value_eur": 4859.79272990916,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.5244818247729,
+"spread_slippage": 9.8097123323511
+},
+"realized": [
+{
+"ts": "2026-12-29T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 86.44898683708516,
+"pnl": -90.20727009084027,
+"ccy": "EUR",
+"pnl_eur": -90.20727009084027
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2027-01-01T00:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"SOL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

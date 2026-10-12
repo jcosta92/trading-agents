@@ -1,0 +1,85 @@
+{
+"agent_id": "jesse_donchian.XRP",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4688.439444835449
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-25T12:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": 6372.4934858955485,
+"price": 0.7767759999999999,
+"mid": 0.776,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054231,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-28T04:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": -6372.4934858955485,
+"price": 0.7316556120000001,
+"mid": 0.732388,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.656176553472303
+},
+"fees_eur": 11.656176553472303,
+"spread_cost_eur": 4.667137759147895,
+"value_eur": 4662.470621388921,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.031176553472303,
+"spread_slippage": 9.612192704202126
+},
+"realized": [
+{
+"ts": "2026-12-28T04:00:00+00:00",
+"inst": "XRP_SPOT",
+"qty": 6372.4934858955485,
+"pnl": -287.5293786110787,
+"ccy": "EUR",
+"pnl_eur": -287.5293786110787
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2027-01-02T12:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"XRP_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}
