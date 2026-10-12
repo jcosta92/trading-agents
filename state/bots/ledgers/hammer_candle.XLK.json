@@ -1,0 +1,101 @@
+{
+"agent_id": "hammer_candle.XLK",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.09442320299513,
+"USD": 5525.651910258716
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-11-24T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.905576797005,
+"amount_to": 5429.878400943987,
+"rate": 1.0968520641326904,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855716730380664,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-24T20:55:00+00:00",
+"inst": "XLK",
+"kind": "stock",
+"qty": 34.55619330921977,
+"price": 157.11851328277587,
+"mid": 157.0399932861328,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4606834871694309
+},
+"fees_eur": 0.42000512396692746,
+"spread_cost_eur": 2.473763118440343,
+"value_eur": 4950.0,
+"eur_rate": 1.0968520641326904,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "XLK",
+"kind": "stock",
+"qty": -34.55619330921977,
+"price": 159.92000000000002,
+"mid": 160.0,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5745237517100457
+},
+"fees_eur": 0.5273553941415459,
+"spread_cost_eur": 2.5375305913282435,
+"value_eur": 5072.523652066169,
+"eur_rate": 1.0894432067871094,
+"reason": "sbx:time stop (10 bars)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.4855716730380664,
+"commissions": 0.9473605181084733,
+"spread_slippage": 5.011293709768586
+},
+"realized": [
+{
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "XLK",
+"qty": 34.55619330921977,
+"pnl": 96.80871655360927,
+"ccy": "USD",
+"pnl_eur": 88.86072807696793
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-11",
+"pos": {}
+},
+"last_ts": "2026-12-11T20:55:00+00:00",
+"orders": [],
+"order_seq": 11,
+"open_buy_fees": {
+"XLK": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

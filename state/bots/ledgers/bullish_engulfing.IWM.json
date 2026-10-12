@@ -1,0 +1,101 @@
+{
+"agent_id": "bullish_engulfing.IWM",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.13609945585176,
+"USD": 5515.019498819963
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-11-24T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.863900544148,
+"amount_to": 5429.832701973821,
+"rate": 1.0968520641326904,
+"fee_rate": 0.0003,
+"fee_eur": 1.48555917016256,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-24T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": 20.28864096249049,
+"price": 267.6087436065674,
+"mid": 267.4750061035156,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.41498451700285705
+},
+"fees_eur": 0.3783413739855576,
+"spread_cost_eur": 2.4737631184405946,
+"value_eur": 4950.0,
+"eur_rate": 1.0968520641326904,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": -20.28864096249049,
+"price": 271.8539952392578,
+"mid": 271.989990234375,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5286048079375918
+},
+"fees_eur": 0.4852063922602325,
+"spread_cost_eur": 2.532627319569333,
+"value_eur": 5062.7220118191135,
+"eur_rate": 1.0894432067871094,
+"reason": "sbx:time stop (10 bars)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.48555917016256,
+"commissions": 0.8635477662457901,
+"spread_slippage": 5.006390438009928
+},
+"realized": [
+{
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "IWM",
+"qty": 20.28864096249049,
+"pnl": 86.13038617108289,
+"ccy": "USD",
+"pnl_eur": 79.05908782991185
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-11",
+"pos": {}
+},
+"last_ts": "2026-12-11T20:55:00+00:00",
+"orders": [],
+"order_seq": 11,
+"open_buy_fees": {
+"IWM": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

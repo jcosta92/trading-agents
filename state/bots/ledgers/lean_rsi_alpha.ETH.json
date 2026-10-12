@@ -1,0 +1,85 @@
+{
+"agent_id": "lean_rsi_alpha.ETH",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4313.79375977305
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 2.8249865980638327,
+"price": 1752.2207019999998,
+"mid": 1751.17,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.968219068558226,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-28T00:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -2.8249865980638327,
+"price": 1517.4889600000001,
+"mid": 1518.4,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.71721493677456
+},
+"fees_eur": 10.71721493677456,
+"spread_cost_eur": 2.573675790299953,
+"value_eur": 4286.885974709824,
+"eur_rate": 1.0,
+"reason": "sbx:time stop (14 bars)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 23.09221493677456,
+"spread_slippage": 5.541894858858179
+},
+"realized": [
+{
+"ts": "2026-11-28T00:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 2.8249865980638327,
+"pnl": -663.1140252901764,
+"ccy": "EUR",
+"pnl_eur": -663.1140252901764
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-11T00:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"ETH_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

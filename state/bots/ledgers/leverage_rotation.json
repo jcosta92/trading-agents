@@ -1,0 +1,167 @@
+{
+"agent_id": "leverage_rotation",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 44.27954061368826,
+"USD": 4734.72627741472
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-12T19:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4952.018181632905,
+"amount_to": 5544.95177890753,
+"rate": 1.1200717687606812,
+"fee_rate": 0.0003,
+"fee_eur": 1.4856054544889048,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-12T19:55:00+00:00",
+"inst": "SSO",
+"kind": "stock",
+"qty": 76.9664508768584,
+"price": 72.036,
+"mid": 72.0,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5965235421585774
+},
+"fees_eur": 0.5325761784163251,
+"spread_cost_eur": 2.4737631184408735,
+"value_eur": 4950.0,
+"eur_rate": 1.1200717687606812,
+"reason": "lr:buy (SPY 777.90 > SMA 723.38)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-17T20:55:00+00:00",
+"inst": "SSO",
+"kind": "stock",
+"qty": -76.9664508768584,
+"price": 62.733616889953616,
+"mid": 62.76499938964844,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6959882493179558
+},
+"fees_eur": 0.6322357263738201,
+"spread_cost_eur": 2.194149018263117,
+"value_eur": 4386.103887508376,
+"eur_rate": 1.1008366346359253,
+"reason": "lr:sell (SPY 730.05 < SMA 732.33)",
+"seq": 3
+},
+{
+"type": "fx",
+"ts": "2026-11-30T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 3.702277753406742,
+"amount_to": 4.0291387108909476,
+"rate": 1.0886130332946777,
+"fee_rate": 0.0003,
+"fee_eur": 0.001110683326022155,
+"reason": "FX for stock purchase",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-11-30T20:55:00+00:00",
+"inst": "SSO",
+"kind": "stock",
+"qty": 76.40360538214014,
+"price": 63.23160076332092,
+"mid": 63.20000076293945,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5947207480389949
+},
+"fees_eur": 0.5463105160876843,
+"spread_cost_eur": 2.217825696899864,
+"value_eur": 4437.869219497082,
+"eur_rate": 1.0886130332946777,
+"reason": "lr:buy (SPY 734.96 > SMA 733.61)",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-04T20:55:00+00:00",
+"inst": "SSO",
+"kind": "stock",
+"qty": -76.40360538214014,
+"price": 61.97899332237244,
+"mid": 62.0099983215332,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6922703701233627
+},
+"fees_eur": 0.6390347421559579,
+"spread_cost_eur": 2.186725668709831,
+"value_eur": 4371.264611751298,
+"eur_rate": 1.0833063125610352,
+"reason": "lr:sell (SPY 728.34 < SMA 734.65)",
+"seq": 6
+}
+],
+"costs": {
+"fx": 1.486716137814927,
+"commissions": 2.3501571630337876,
+"spread_slippage": 9.072463502313687
+},
+"realized": [
+{
+"ts": "2026-11-17T20:55:00+00:00",
+"inst": "SSO",
+"qty": 76.9664508768584,
+"pnl": -715.9714126771024,
+"ccy": "USD",
+"pnl_eur": -650.3884319891774
+},
+{
+"ts": "2026-12-04T20:55:00+00:00",
+"inst": "SSO",
+"qty": 76.40360538214014,
+"pnl": -95.70372461696013,
+"ccy": "USD",
+"pnl_eur": -88.34410314725092
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-11",
+"signal": {
+"day": "2026-12-11",
+"spy": 705.73,
+"sma200": 735.34,
+"above": false
+}
+},
+"last_ts": "2026-12-11T20:55:00+00:00",
+"order_seq": 4,
+"orders": [],
+"open_buy_fees": {
+"SSO": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

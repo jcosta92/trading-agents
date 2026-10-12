@@ -1,0 +1,101 @@
+{
+"agent_id": "coppock_curve.TLT",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.00071946350454,
+"USD": 5356.5339747105245
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-11-20T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.9992805364955,
+"amount_to": 5431.172656485066,
+"rate": 1.0970927476882935,
+"fee_rate": 0.0003,
+"fee_eur": 1.485599784160513,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-20T20:55:00+00:00",
+"inst": "TLT",
+"kind": "stock",
+"qty": 66.67356478705841,
+"price": 81.45070866394043,
+"mid": 81.41000366210938,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5635554280129481
+},
+"fees_eur": 0.5136807523342282,
+"spread_cost_eur": 2.4737631184409246,
+"value_eur": 4950.0,
+"eur_rate": 1.0970927476882935,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-08T20:55:00+00:00",
+"inst": "TLT",
+"kind": "stock",
+"qty": -66.67356478705841,
+"price": 80.34980438995362,
+"mid": 80.38999938964844,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6739139105185415
+},
+"fees_eur": 0.6200682019224312,
+"spread_cost_eur": 2.465816448476066,
+"value_eur": 4929.167080504298,
+"eur_rate": 1.0868383646011353,
+"reason": "sbx:exit (exit)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.485599784160513,
+"commissions": 1.1337489542566592,
+"spread_slippage": 4.93957956691699
+},
+"realized": [
+{
+"ts": "2026-12-08T20:55:00+00:00",
+"inst": "TLT",
+"qty": 66.67356478705841,
+"pnl": -73.40121243600932,
+"ccy": "USD",
+"pnl_eur": -67.53645696243639
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-11",
+"pos": {}
+},
+"last_ts": "2026-12-11T20:55:00+00:00",
+"orders": [],
+"order_seq": 2,
+"open_buy_fees": {
+"TLT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

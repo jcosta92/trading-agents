@@ -1,0 +1,85 @@
+{
+"agent_id": "ichimoku_tk.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4764.699712720327
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-01T04:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 72.96712377056478,
+"price": 67.838771,
+"mid": 67.771,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054462,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -72.96712377056478,
+"price": 64.945989,
+"mid": 65.011,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.847305044411847
+},
+"fees_eur": 11.847305044411847,
+"spread_cost_eur": 4.743665683448069,
+"value_eur": 4738.9220177647385,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.222305044411847,
+"spread_slippage": 9.68872062850253
+},
+"realized": [
+{
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 72.96712377056478,
+"pnl": -211.07798223526171,
+"ccy": "EUR",
+"pnl_eur": -211.07798223526171
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-12T16:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"SOL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

@@ -1,0 +1,98 @@
+{
+"agent_id": "pring_kst.DIA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.16111911463031,
+"USD": 3.1941116418465754e-13
+},
+"positions": {
+"DIA": {
+"inst_id": "DIA",
+"qty": 10.67085829780537,
+"avg_price": 504.3820698852539,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-12-07T20:55:00+00:00",
+"last_mark": 490.17999267578125
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-07T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.83888088537,
+"amount_to": 5382.573774458438,
+"rate": 1.087311029434204,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855516642664952,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-07T20:55:00+00:00",
+"inst": "DIA",
+"kind": "stock",
+"qty": 10.67085829780537,
+"price": 504.3820698852539,
+"mid": 504.1300048828125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3841787591278706
+},
+"fees_eur": 0.3533292211040872,
+"spread_cost_eur": 2.473763118440561,
+"value_eur": 4949.999999999999,
+"eur_rate": 1.087311029434204,
+"reason": "sbe:buy",
+"seq": 2
+}
+],
+"costs": {
+"fx": 1.4855516642664952,
+"commissions": 0.3533292211040872,
+"spread_slippage": 2.473763118440561
+},
+"realized": [],
+"meta": {
+"state": {
+"done_day": "2026-12-11",
+"pos": {
+"DIA": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 504.38206989,
+"entry_ts": "2026-12-07T20:55:00+00:00",
+"hi": 509.989990234375,
+"bars": 4,
+"hic": 507.6400146484375
+}
+}
+},
+"last_ts": "2026-12-11T20:55:00+00:00",
+"orders": [],
+"order_seq": 1,
+"open_buy_fees": {
+"DIA": 0.3841787591278706
+}
+},
+"halted": false,
+"halt_reason": null
+}

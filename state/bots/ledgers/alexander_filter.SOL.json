@@ -1,0 +1,181 @@
+{
+"agent_id": "alexander_filter.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 3473.383710080271
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-18T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 72.37336550785115,
+"price": 68.395327,
+"mid": 68.327,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.94505494505469,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-21T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -72.37336550785115,
+"price": 62.670266999999996,
+"mid": 62.733,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.339145350164054
+},
+"fees_eur": 11.339145350164054,
+"spread_cost_eur": 4.540198338404133,
+"value_eur": 4535.658140065621,
+"eur_rate": 1.0,
+"reason": "sbx:close 5% below the highest close",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-24T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 68.39395982940633,
+"price": 66.033968,
+"mid": 65.968,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.290811386920756
+},
+"fees_eur": 11.290811386920756,
+"spread_cost_eur": 4.511812742026142,
+"value_eur": 4516.324554768303,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -68.39395982940633,
+"price": 53.253693000000005,
+"mid": 53.307,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.105577349523843
+},
+"fees_eur": 9.105577349523843,
+"spread_cost_eur": 3.6458768166259348,
+"value_eur": 3642.230939809537,
+"eur_rate": 1.0,
+"reason": "sbx:close 5% below the highest close",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-07T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 64.21557076006009,
+"price": 56.54048399999999,
+"mid": 56.484,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.076948627775112
+},
+"fees_eur": 9.076948627775112,
+"spread_cost_eur": 3.6271522988106195,
+"value_eur": 3630.7794511100446,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-11T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -64.21557076006009,
+"price": 53.794152,
+"mid": 53.848,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 8.63605543558357
+},
+"fees_eur": 8.63605543558357,
+"spread_cost_eur": 3.4578800542878514,
+"value_eur": 3454.4221742334275,
+"eur_rate": 1.0,
+"reason": "sbx:close 5% below the highest close",
+"seq": 6
+}
+],
+"costs": {
+"commissions": 61.823538149967334,
+"spread_slippage": 24.72797519520937
+},
+"realized": [
+{
+"ts": "2026-11-21T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 72.37336550785115,
+"pnl": -414.34185993437825,
+"ccy": "EUR",
+"pnl_eur": -414.34185993437825
+},
+{
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 68.39395982940633,
+"pnl": -874.0936149587657,
+"ccy": "EUR",
+"pnl_eur": -874.0936149587657
+},
+{
+"ts": "2026-12-11T00:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 64.21557076006009,
+"pnl": -176.35727687661705,
+"ccy": "EUR",
+"pnl_eur": -176.35727687661705
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-11T00:00:00+00:00",
+"order_seq": 6,
+"open_buy_fees": {
+"SOL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

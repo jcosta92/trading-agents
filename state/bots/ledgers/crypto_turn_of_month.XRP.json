@@ -1,0 +1,133 @@
+{
+"agent_id": "crypto_turn_of_month.XRP",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4580.3519107754555
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-25T02:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": 4239.042428575669,
+"price": 1.1677165499999997,
+"mid": 1.16655,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375000000000002
+},
+"fees_eur": 12.375000000000002,
+"spread_cost_eur": 4.945054945053957,
+"value_eur": 4950.000000000001,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-03T12:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": -4239.042428575669,
+"price": 1.1219669099999998,
+"mid": 1.12309,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.890163337369845
+},
+"fees_eur": 11.890163337369845,
+"spread_cost_eur": 4.76082616110949,
+"value_eur": 4756.065334947938,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-25T02:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": 5678.465151742813,
+"price": 0.83367284,
+"mid": 0.83284,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.834955424736155
+},
+"fees_eur": 11.834955424736155,
+"spread_cost_eur": 4.729252916977177,
+"value_eur": 4733.982169894462,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-03T12:00:00+00:00",
+"inst": "XRP_SPOT",
+"kind": "crypto_spot",
+"qty": -5678.465151742813,
+"price": 0.80228691,
+"mid": 0.80309,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.389395650336056
+},
+"fees_eur": 11.389395650336056,
+"spread_cost_eur": 4.560318578713171,
+"value_eur": 4555.758260134422,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+}
+],
+"costs": {
+"commissions": 47.48951441244206,
+"spread_slippage": 18.995452601853795
+},
+"realized": [
+{
+"ts": "2026-11-03T12:00:00+00:00",
+"inst": "XRP_SPOT",
+"qty": 4239.042428575669,
+"pnl": -193.93466505206226,
+"ccy": "EUR",
+"pnl_eur": -193.93466505206226
+},
+{
+"ts": "2026-12-03T12:00:00+00:00",
+"inst": "XRP_SPOT",
+"qty": 5678.465151742813,
+"pnl": -178.22390976003933,
+"ccy": "EUR",
+"pnl_eur": -178.22390976003933
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-12T19:00:00+00:00",
+"order_seq": 4,
+"open_buy_fees": {
+"XRP_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

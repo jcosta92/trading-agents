@@ -1,0 +1,85 @@
+{
+"agent_id": "stochrsi_trend.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4915.562834902288
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-02T02:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 74.39976747592674,
+"price": 66.53246599999999,
+"mid": 66.466,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054296,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-02T23:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -74.39976747592674,
+"price": 65.728206,
+"mid": 65.794,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.225408107524531
+},
+"fees_eur": 12.225408107524531,
+"spread_cost_eur": 4.895058301310885,
+"value_eur": 4890.1632430098125,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.60040810752453,
+"spread_slippage": 9.840113246365181
+},
+"realized": [
+{
+"ts": "2026-12-02T23:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 74.39976747592674,
+"pnl": -59.83675699018773,
+"ccy": "EUR",
+"pnl_eur": -59.83675699018773
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-12T19:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"SOL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}
