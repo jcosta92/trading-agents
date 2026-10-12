@@ -1,0 +1,281 @@
+{
+"agent_id": "hammer_candle.IWM",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 45.48525594582037,
+"USD": -9.392486788328824e-14
+},
+"positions": {
+"IWM": {
+"inst_id": "IWM",
+"qty": 18.178475747880373,
+"avg_price": 266.7633198852539,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-12-23T20:55:00+00:00",
+"last_mark": 268.0899963378906
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-23T19:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.862006231096,
+"amount_to": 5431.022099020961,
+"rate": 1.0970927476882935,
+"fee_rate": 0.0003,
+"fee_eur": 1.485558601869343,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-23T19:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": 19.66842457321812,
+"price": 276.10798622131347,
+"mid": 275.9700012207031,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.41299796390801763
+},
+"fees_eur": 0.37644762922574604,
+"spread_cost_eur": 2.4737631184406164,
+"value_eur": 4950.0,
+"eur_rate": 1.0970927476882935,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-06T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": -19.66842457321812,
+"price": 273.4532013397217,
+"mid": 273.5899963378906,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5237928734040377
+},
+"fees_eur": 0.4774371852404752,
+"spread_cost_eur": 2.452429030406045,
+"value_eur": 4902.405631782973,
+"eur_rate": 1.0970927476882935,
+"reason": "sbx:time stop (10 bars)",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-11-13T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": 19.335376349374314,
+"price": 278.0589734344482,
+"mid": 277.9200134277344,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4119312104470459
+},
+"fees_eur": 0.3754752834844953,
+"spread_cost_eur": 2.449058234123774,
+"value_eur": 4900.565526482971,
+"eur_rate": 1.0970927476882935,
+"reason": "sbe:buy",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-11-19T17:05:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": -19.335376349374314,
+"price": 264.02394674612077,
+"mid": 264.1560247585,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5170942593840641
+},
+"fees_eur": 0.471331398802557,
+"spread_cost_eur": 2.3277686250417267,
+"value_eur": 4653.209481459304,
+"eur_rate": 1.0970927476882935,
+"reason": "sbx:stop",
+"seq": 5
+},
+{
+"type": "fx",
+"ts": "2026-12-08T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 1.0582383455424202,
+"amount_to": 1.1497889926176867,
+"rate": 1.0868383646011353,
+"fee_rate": 0.0003,
+"fee_eur": 0.0003174715036629028,
+"reason": "FX for stock purchase",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-12-08T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": 18.86855699947623,
+"price": 270.62523522949215,
+"mid": 270.489990234375,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.41043598806932236
+},
+"fees_eur": 0.37764216045129256,
+"spread_cost_eur": 2.347982903785622,
+"value_eur": 4698.3137904764035,
+"eur_rate": 1.0868383646011353,
+"reason": "sbe:buy",
+"seq": 7
+},
+{
+"type": "trade",
+"ts": "2026-12-15T20:45:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": -18.86855699947623,
+"price": 256.96542648176575,
+"mid": 257.0939734685,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5103164640765202
+},
+"fees_eur": 0.4737777864073426,
+"spread_cost_eur": 2.251830532679302,
+"value_eur": 4501.409234825928,
+"eur_rate": 1.0771219730377197,
+"reason": "sbx:stop",
+"seq": 8
+},
+{
+"type": "fx",
+"ts": "2026-12-23T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 1.5944994775415897,
+"amount_to": 1.7022866141232953,
+"rate": 1.0679197311401367,
+"fee_rate": 0.0003,
+"fee_eur": 0.00047834984326233787,
+"reason": "FX for stock purchase",
+"seq": 9
+},
+{
+"type": "trade",
+"ts": "2026-12-23T20:55:00+00:00",
+"inst": "IWM",
+"kind": "stock",
+"qty": 18.178475747880373,
+"price": 266.7633198852539,
+"mid": 266.6300048828125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.40822565782046083
+},
+"fees_eur": 0.38226249213003055,
+"spread_cost_eur": 2.2693311754080776,
+"value_eur": 4540.9316819915475,
+"eur_rate": 1.0679197311401367,
+"reason": "sbe:buy",
+"seq": 10
+}
+],
+"costs": {
+"fx": 1.4863544232162682,
+"commissions": 2.934373935741939,
+"spread_slippage": 16.572163619885163
+},
+"realized": [
+{
+"ts": "2026-11-06T20:55:00+00:00",
+"inst": "IWM",
+"qty": 19.66842457321812,
+"pnl": -52.21543620170717,
+"ccy": "USD",
+"pnl_eur": -47.59436821702758
+},
+{
+"ts": "2026-11-19T17:05:00+00:00",
+"inst": "IWM",
+"qty": 19.335376349374314,
+"pnl": -271.3725230923236,
+"ccy": "USD",
+"pnl_eur": -247.35604502366658
+},
+{
+"ts": "2026-12-15T20:45:00+00:00",
+"inst": "IWM",
+"qty": 18.86855699947623,
+"pnl": -257.7408799584196,
+"ccy": "USD",
+"pnl_eur": -239.28662343739393
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-24",
+"pos": {
+"IWM": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 266.76331989,
+"entry_ts": "2026-12-23T20:55:00+00:00",
+"hi": 268.8800048828125,
+"bars": 1,
+"hic": 268.1300048828125
+}
+}
+},
+"last_ts": "2026-12-24T17:55:00+00:00",
+"orders": [
+{
+"id": 22,
+"inst": "IWM",
+"side": "sell",
+"type": "stop",
+"price": 253.4251538955,
+"qty": 18.178475747880373,
+"eur": null,
+"tag": "sbx:stop",
+"placed": "2026-12-24T17:50:00+00:00"
+}
+],
+"order_seq": 22,
+"open_buy_fees": {
+"IWM": 0.40822565782046083
+}
+},
+"halted": false,
+"halt_reason": null
+}

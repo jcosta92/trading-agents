@@ -1,0 +1,645 @@
+{
+"agent_id": "tasc_one_percent_week_adaptive.TQQQ",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 28.391790133665914,
+"USD": 5061.997332963681
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-12T17:05:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4952.012708325739,
+"amount_to": 5282.816298556786,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 1.4856038124971747,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-12T17:05:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 66.33931101935886,
+"price": 79.62479158401489,
+"mid": 79.58499908447266,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5624848131950064
+},
+"fees_eur": 0.5271045132422401,
+"spread_cost_eur": 2.4737631184403908,
+"value_eur": 4950.0,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-10-13T13:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -66.33931101935886,
+"price": 77.47024818420411,
+"mid": 77.50900268554688,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6683548647092065
+},
+"fees_eur": 0.6263153375369336,
+"spread_cost_eur": 2.4092343330566535,
+"value_eur": 4816.059431781239,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-10-19T13:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 72.32952818976294,
+"price": 71.0355,
+"mid": 71.0,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5816714787918107
+},
+"fees_eur": 0.545084337395535,
+"spread_cost_eur": 2.406190007014815,
+"value_eur": 4814.786204036784,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-10-20T13:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -72.32952818976294,
+"price": 69.68713912200928,
+"mid": 69.72200012207031,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6855044993997503
+},
+"fees_eur": 0.6423862600468138,
+"spread_cost_eur": 2.3628785910250865,
+"value_eur": 4723.394303460133,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 5
+},
+{
+"type": "fx",
+"ts": "2026-10-26T13:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 0.8327298812696994,
+"amount_to": 0.8883577745409639,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 0.0002498189643809212,
+"reason": "FX for stock purchase",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-10-26T13:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 75.16622030504311,
+"price": 67.05350664138794,
+"mid": 67.0199966430664,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5907574036370531
+},
+"fees_eur": 0.5535987574839698,
+"spread_cost_eur": 2.360386120227182,
+"value_eur": 4723.132626574431,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 7
+},
+{
+"type": "trade",
+"ts": "2026-10-30T13:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -75.16622030504311,
+"price": 63.85005896949768,
+"mid": 63.88199996948242,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6896243761762729
+},
+"fees_eur": 0.6462469965359855,
+"spread_cost_eur": 2.249868600611345,
+"value_eur": 4497.487332622126,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 8
+},
+{
+"type": "fx",
+"ts": "2026-11-02T14:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 2.270966040819078,
+"amount_to": 2.422670764502982,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 0.0006812898122454669,
+"reason": "FX for stock purchase",
+"seq": 9
+},
+{
+"type": "trade",
+"ts": "2026-11-02T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 75.85942471676755,
+"price": 63.281625,
+"mid": 63.25,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5929777373678065
+},
+"fees_eur": 0.5556794322025214,
+"spread_cost_eur": 2.248153768587778,
+"value_eur": 4498.555690944395,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 10
+},
+{
+"type": "trade",
+"ts": "2026-11-02T17:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -75.85942471676755,
+"price": 62.24885877990723,
+"mid": 62.279998779296875,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6902542872639792
+},
+"fees_eur": 0.6468372862104486,
+"spread_cost_eur": 2.2136761100918285,
+"value_eur": 4425.138544074139,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 11
+},
+{
+"type": "fx",
+"ts": "2026-11-09T14:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 0.7816493410457018,
+"amount_to": 0.8338649599363634,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 0.00023449480231363395,
+"reason": "FX for stock purchase",
+"seq": 12
+},
+{
+"type": "trade",
+"ts": "2026-11-09T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 87.81755009927546,
+"price": 53.76687167930603,
+"mid": 53.7400016784668,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6312796129679793
+},
+"fees_eur": 0.5915721194731636,
+"spread_cost_eur": 2.211235157178606,
+"value_eur": 4424.681549514699,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 13
+},
+{
+"type": "trade",
+"ts": "2026-11-09T16:00:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -87.81755009927546,
+"price": 57.53055269760001,
+"mid": 57.53055269760001,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7353547721594454
+},
+"fees_eur": 0.6891009501888253,
+"spread_cost_eur": 0.0,
+"value_eur": 4734.4092580418355,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 14
+},
+{
+"type": "trade",
+"ts": "2026-11-16T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 91.09478355157354,
+"price": 55.40969096946716,
+"mid": 55.38199996948242,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.64177659171569
+},
+"fees_eur": 0.6014088381605496,
+"spread_cost_eur": 2.3638400212227126,
+"value_eur": 4730.043882467745,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 15
+},
+{
+"type": "trade",
+"ts": "2026-11-16T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -91.09478355157354,
+"price": 54.55125633264728,
+"mid": 54.578545605449996,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7441448904103215
+},
+"fees_eur": 0.6973381699204155,
+"spread_cost_eur": 2.329546612137233,
+"value_eur": 4656.763677663394,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 16
+},
+{
+"type": "trade",
+"ts": "2026-11-23T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 98.98867581039563,
+"price": 50.19508316802978,
+"mid": 50.16999816894531,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6670607286206972
+},
+"fees_eur": 0.6251026026203619,
+"spread_cost_eur": 2.326941889141895,
+"value_eur": 4656.210720173438,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 17
+},
+{
+"type": "trade",
+"ts": "2026-11-23T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -98.98867581039563,
+"price": 49.41743584398878,
+"mid": 49.442156922449996,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7678311192652147
+},
+"fees_eur": 0.7195345347612461,
+"spread_cost_eur": 2.293183779774899,
+"value_eur": 4584.074375771082,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 18
+},
+{
+"type": "trade",
+"ts": "2026-11-30T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 97.88109861150404,
+"price": 49.96997219467163,
+"mid": 49.94499969482422,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6635131588526475
+},
+"fees_eur": 0.6217781750235364,
+"spread_cost_eur": 2.290586980733797,
+"value_eur": 4583.4645484491,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 19
+},
+{
+"type": "trade",
+"ts": "2026-12-03T16:00:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -97.88109861150404,
+"price": 54.0560168159763,
+"mid": 54.0560168159763,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7725090424903472
+},
+"fees_eur": 0.7239182165722485,
+"spread_cost_eur": 0.0,
+"value_eur": 4958.254444112242,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 20
+},
+{
+"type": "trade",
+"ts": "2026-12-07T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 112.23732423011448,
+"price": 47.09343546295166,
+"mid": 47.06990051269531,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7523267843144574
+},
+"fees_eur": 0.7050054226223015,
+"spread_cost_eur": 2.4753494781249383,
+"value_eur": 4953.17430572793,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 21
+},
+{
+"type": "trade",
+"ts": "2026-12-07T17:50:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -112.23732423011448,
+"price": 46.36384041113595,
+"mid": 46.3870339281,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.8595241041232832
+},
+"fees_eur": 0.8054600300236119,
+"spread_cost_eur": 2.4394383454180426,
+"value_eur": 4876.4372524908,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 22
+},
+{
+"type": "trade",
+"ts": "2026-12-14T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 112.65979989990676,
+"price": 46.18307984733581,
+"mid": 46.15999984741211,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7551586387290751
+},
+"fees_eur": 0.707659153368046,
+"spread_cost_eur": 2.436636312955634,
+"value_eur": 4875.709262225051,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy the week's open",
+"seq": 23
+},
+{
+"type": "trade",
+"ts": "2026-12-14T16:50:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -112.65979989990676,
+"price": 45.46758848542388,
+"mid": 45.49033365225,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.8606794487954778
+},
+"fees_eur": 0.8065427035052389,
+"spread_cost_eur": 2.401286811783792,
+"value_eur": 4800.172336756941,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit stop",
+"seq": 24
+},
+{
+"type": "fx",
+"ts": "2026-12-21T14:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 15.710156277460243,
+"amount_to": 16.82605996680377,
+"rate": 1.0713521242141724,
+"fee_rate": 0.0003,
+"fee_eur": 0.004713046883237482,
+"reason": "FX for stock purchase",
+"seq": 25
+},
+{
+"type": "trade",
+"ts": "2026-12-21T14:30:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": 94.00734970117874,
+"price": 54.70233673667907,
+"mid": 54.67499923706055,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6511055410928754
+},
+"fees_eur": 0.6077418678480297,
+"spread_cost_eur": 2.398768648057309,
+"value_eur": 4799.936064763533,
+"eur_rate": 1.0713521242141724,
+"reason": "opw:buy the week's open",
+"seq": 26
+},
+{
+"type": "trade",
+"ts": "2026-12-21T14:40:00+00:00",
+"inst": "TQQQ",
+"kind": "stock",
+"qty": -94.00734970117874,
+"price": 53.854860788055554,
+"mid": 53.8818016889,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7553982473558228
+},
+"fees_eur": 0.7050886727927114,
+"spread_cost_eur": 2.3639685120390377,
+"value_eur": 4725.57305556707,
+"eur_rate": 1.0713521242141724,
+"reason": "opw:exit stop",
+"seq": 27
+}
+],
+"costs": {
+"fx": 1.4914824629593522,
+"commissions": 14.350504377534737,
+"spread_slippage": 47.05493319762297
+},
+"realized": [
+{
+"ts": "2026-10-13T13:30:00+00:00",
+"inst": "TQQQ",
+"qty": 66.33931101935886,
+"pnl": -142.93092470475398,
+"ccy": "USD",
+"pnl_eur": -133.94056821876066
+},
+{
+"ts": "2026-10-20T13:30:00+00:00",
+"inst": "TQQQ",
+"qty": 72.32952818976294,
+"pnl": -97.52630613460288,
+"ccy": "USD",
+"pnl_eur": -91.39190057664993
+},
+{
+"ts": "2026-10-30T13:30:00+00:00",
+"inst": "TQQQ",
+"qty": 75.16622030504311,
+"pnl": -240.7910534409807,
+"ccy": "USD",
+"pnl_eur": -225.64529395230457
+},
+{
+"ts": "2026-11-02T17:30:00+00:00",
+"inst": "TQQQ",
+"qty": 75.85942471676755,
+"pnl": -78.34505132314789,
+"ccy": "USD",
+"pnl_eur": -73.41714687025579
+},
+{
+"ts": "2026-11-09T16:00:00+00:00",
+"inst": "TQQQ",
+"qty": 87.81755009927546,
+"pnl": 330.5172463817237,
+"ccy": "USD",
+"pnl_eur": 309.7277085271369
+},
+{
+"ts": "2026-11-16T14:30:00+00:00",
+"inst": "TQQQ",
+"qty": 91.09478355157354,
+"pnl": -78.19891743428056,
+"ccy": "USD",
+"pnl_eur": -73.2802048043499
+},
+{
+"ts": "2026-11-23T14:30:00+00:00",
+"inst": "TQQQ",
+"qty": 98.98867581039563,
+"pnl": -76.97827885431678,
+"ccy": "USD",
+"pnl_eur": -72.13634440235637
+},
+{
+"ts": "2026-12-03T16:00:00+00:00",
+"inst": "TQQQ",
+"qty": 97.88109861150404,
+"pnl": 399.9465365089284,
+"ccy": "USD",
+"pnl_eur": 374.7898956631422
+},
+{
+"ts": "2026-12-07T17:50:00+00:00",
+"inst": "TQQQ",
+"qty": 112.23732423011448,
+"pnl": -81.88779638732669,
+"ccy": "USD",
+"pnl_eur": -76.73705323712852
+},
+{
+"ts": "2026-12-14T16:50:00+00:00",
+"inst": "TQQQ",
+"qty": 112.65979989990676,
+"pnl": -80.60711366310979,
+"ccy": "USD",
+"pnl_eur": -75.53692546811075
+},
+{
+"ts": "2026-12-21T14:40:00+00:00",
+"inst": "TQQQ",
+"qty": 94.00734970117874,
+"pnl": -79.6689678655893,
+"ccy": "USD",
+"pnl_eur": -74.36300919646358
+}
+],
+"meta": {
+"state": {
+"week": "2026-12-28",
+"done_day": "2026-12-24"
+},
+"orders": [
+{
+"id": 42,
+"inst": "TQQQ",
+"side": "buy",
+"type": "market",
+"price": null,
+"qty": null,
+"eur": 4706.2284338991785,
+"tag": "opw:buy the week's open",
+"placed": "2026-12-24T17:55:00+00:00"
+}
+],
+"order_seq": 42,
+"last_ts": "2026-12-24T17:55:00+00:00",
+"open_buy_fees": {
+"TQQQ": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

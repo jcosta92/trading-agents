@@ -1,0 +1,85 @@
+{
+"agent_id": "ft_fadxsma.LINK",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4951.2746044925825
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-23T02:00:00+00:00",
+"inst": "LINK_SPOT",
+"kind": "crypto_spot",
+"qty": 686.1635059711473,
+"price": 7.214024,
+"mid": 7.2025,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.907348242811867,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-23T03:00:00+00:00",
+"inst": "LINK_SPOT",
+"kind": "crypto_spot",
+"qty": -686.1635059711473,
+"price": 7.1789952,
+"mid": 7.1905,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.314911289455095
+},
+"fees_eur": 12.314911289455095,
+"spread_cost_eur": 7.894173903496843,
+"value_eur": 4925.964515782038,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.689911289455097,
+"spread_slippage": 15.80152214630871
+},
+"realized": [
+{
+"ts": "2026-12-23T03:00:00+00:00",
+"inst": "LINK_SPOT",
+"qty": 686.1635059711473,
+"pnl": -24.035484217962182,
+"ccy": "EUR",
+"pnl_eur": -24.035484217962182
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-26T22:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"LINK_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

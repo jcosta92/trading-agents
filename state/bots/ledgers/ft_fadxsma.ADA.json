@@ -1,0 +1,85 @@
+{
+"agent_id": "ft_fadxsma.ADA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4941.122179834299
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-23T03:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 41882.14111658635,
+"price": 0.1181888,
+"mid": 0.118,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.907348242811622,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-23T16:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -41882.14111658635,
+"price": 0.117371904,
+"mid": 0.11756,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.289466616126063
+},
+"fees_eur": 12.289466616126063,
+"spread_cost_eur": 7.877863215465371,
+"value_eur": 4915.786646450425,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.664466616126063,
+"spread_slippage": 15.785211458276994
+},
+"realized": [
+{
+"ts": "2026-12-23T16:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 41882.14111658635,
+"pnl": -34.21335354957482,
+"ccy": "EUR",
+"pnl_eur": -34.21335354957482
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-26T22:00:00+00:00",
+"order_seq": 26,
+"open_buy_fees": {
+"ADA_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

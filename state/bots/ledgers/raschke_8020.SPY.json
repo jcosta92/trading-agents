@@ -1,0 +1,101 @@
+{
+"agent_id": "raschke_8020.SPY",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.163712933691386,
+"USD": 5425.344350931663
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-16T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.836287066309,
+"amount_to": 5282.064519988011,
+"rate": 1.067008137702942,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855508861191993,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-16T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": 7.567392584703483,
+"price": 697.9537829589843,
+"mid": 697.60498046875,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3742383584488052
+},
+"fees_eur": 0.3507361801892782,
+"spread_cost_eur": 2.4737631184404894,
+"value_eur": 4950.0,
+"eur_rate": 1.067008137702942,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-17T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": -7.567392584703483,
+"price": 717.0013053588867,
+"mid": 717.3599853515625,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4860104638935537
+},
+"fees_eur": 0.45286456260793295,
+"spread_cost_eur": 2.5291590138295965,
+"value_eur": 5055.7888686454535,
+"eur_rate": 1.0731916427612305,
+"reason": "sbx:time stop (1 bars)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.4855508861191993,
+"commissions": 0.8036007427972112,
+"spread_slippage": 5.002922132270086
+},
+"realized": [
+{
+"ts": "2026-12-17T20:55:00+00:00",
+"inst": "SPY",
+"qty": 7.567392584703483,
+"pnl": 144.14007976599484,
+"ccy": "USD",
+"pnl_eur": 134.30972998926336
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-24",
+"pos": {}
+},
+"last_ts": "2026-12-24T17:55:00+00:00",
+"orders": [],
+"order_seq": 2,
+"open_buy_fees": {
+"SPY": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

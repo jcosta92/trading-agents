@@ -1,0 +1,546 @@
+{
+"agent_id": "tasc_one_percent_week.UPRO",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 47.18926627239582,
+"USD": 5156.102382038994
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-14T13:30:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.916862443048,
+"amount_to": 5282.714049992201,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855750587330476,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-14T13:30:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 34.41656216306365,
+"price": 153.47999572753906,
+"mid": 153.47999572753906,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4602362486082929
+},
+"fees_eur": 0.43128738431379654,
+"spread_cost_eur": 0.0,
+"value_eur": 4950.000000000001,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-10-16T19:55:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -34.41656216306365,
+"price": 146.176875,
+"mid": 146.25,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5638729020162345
+},
+"fees_eur": 0.5284052912637736,
+"spread_cost_eur": 2.3584099561912755,
+"value_eur": 4714.4615024260665,
+"eur_rate": 1.067121982574463,
+"reason": "opw:sell at the week's close",
+"seq": 3
+},
+{
+"type": "fx",
+"ts": "2026-10-20T13:40:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 0.8938712845565298,
+"amount_to": 0.9535835364331433,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 0.00026816138536689405,
+"reason": "FX for stock purchase",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-10-20T13:40:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 34.19685058341206,
+"price": 147.11400604248047,
+"mid": 147.11400604248047,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4595325124186688
+},
+"fees_eur": 0.43062791313700916,
+"spread_cost_eur": 0.0,
+"value_eur": 4714.396072344837,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-10-21T13:35:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -34.19685058341206,
+"price": 150.27000427246094,
+"mid": 150.27000427246094,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.565390986614114
+},
+"fees_eur": 0.5298278883264046,
+"spread_cost_eur": 0.0,
+"value_eur": 4815.5327761842445,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-10-30T13:30:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 35.69204354368724,
+"price": 143.91629516601563,
+"mid": 143.91629516601563,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4643216154704302
+},
+"fees_eur": 0.4351157815625171,
+"spread_cost_eur": 0.0,
+"value_eur": 4813.570292422632,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 7
+},
+{
+"type": "trade",
+"ts": "2026-10-30T19:55:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -35.69204354368724,
+"price": 141.29931011962893,
+"mid": 141.3699951171875,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5682127947377751
+},
+"fees_eur": 0.5324722046929866,
+"spread_cost_eur": 2.364202079934151,
+"value_eur": 4726.0399577897815,
+"eur_rate": 1.067121982574463,
+"reason": "opw:sell at the week's close",
+"seq": 8
+},
+{
+"type": "trade",
+"ts": "2026-11-02T19:00:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 35.55852514559576,
+"price": 141.8273945617676,
+"mid": 141.8273945617676,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4638939560413432
+},
+"fees_eur": 0.4347150219154754,
+"spread_cost_eur": 0.0,
+"value_eur": 4725.957349029717,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 9
+},
+{
+"type": "trade",
+"ts": "2026-11-03T18:30:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -35.55852514559576,
+"price": 141.82739456,
+"mid": 141.82739456,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5677833193427426
+},
+"fees_eur": 0.5320697433042741,
+"spread_cost_eur": 0.0,
+"value_eur": 4725.957348970817,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 10
+},
+{
+"type": "trade",
+"ts": "2026-11-16T14:35:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 37.46015142827683,
+"price": 134.60040664672852,
+"mid": 134.60040664672852,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.46998486502477066
+},
+"fees_eur": 0.4404228126675064,
+"spread_cost_eur": 0.0,
+"value_eur": 4725.000232053839,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 11
+},
+{
+"type": "trade",
+"ts": "2026-11-16T15:50:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -37.46015142827683,
+"price": 134.60040665,
+"mid": 134.60040665,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5738531883023534
+},
+"fees_eur": 0.5377578174501811,
+"spread_cost_eur": 0.0,
+"value_eur": 4725.00023216868,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 12
+},
+{
+"type": "trade",
+"ts": "2026-11-23T14:35:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 42.710482655930186,
+"price": 118.02999877929688,
+"mid": 118.02999877929688,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.48680167594694435
+},
+"fees_eur": 0.4561818460271253,
+"spread_cost_eur": 0.0,
+"value_eur": 4724.031833343715,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 13
+},
+{
+"type": "trade",
+"ts": "2026-11-23T14:45:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -42.710482655930186,
+"price": 118.02999878,
+"mid": 118.02999878,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5906487111918609
+},
+"fees_eur": 0.5534969017945855,
+"spread_cost_eur": 0.0,
+"value_eur": 4724.031833371857,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 14
+},
+{
+"type": "trade",
+"ts": "2026-11-30T15:30:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 41.026362330938355,
+"price": 122.84909637451172,
+"mid": 122.84909637451172,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.48140743854599555
+},
+"fees_eur": 0.45112690620859114,
+"spread_cost_eur": 0.0,
+"value_eur": 4723.032251411232,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 15
+},
+{
+"type": "trade",
+"ts": "2026-12-01T14:35:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -41.026362330938355,
+"price": 125.7699966430664,
+"mid": 125.7699966430664,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.587701078870366
+},
+"fees_eur": 0.5507346755733773,
+"spread_cost_eur": 0.0,
+"value_eur": 4835.328609941076,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 16
+},
+{
+"type": "trade",
+"ts": "2026-12-07T15:45:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 43.352966922007255,
+"price": 118.96829818725585,
+"mid": 118.96829818725585,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4888595530511892
+},
+"fees_eur": 0.4581102826424785,
+"spread_cost_eur": 0.0,
+"value_eur": 4833.2138033898145,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 17
+},
+{
+"type": "trade",
+"ts": "2026-12-07T16:55:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -43.352966922007255,
+"price": 118.96829819,
+"mid": 118.96829819,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5951067041928797
+},
+"fees_eur": 0.5576744869946053,
+"spread_cost_eur": 0.0,
+"value_eur": 4833.213803501298,
+"eur_rate": 1.067121982574463,
+"reason": "opw:exit target",
+"seq": 18
+},
+{
+"type": "trade",
+"ts": "2026-12-14T16:45:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 46.8360941675875,
+"price": 110.09789909362793,
+"mid": 110.09789909362793,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5000160096187827
+},
+"fees_eur": 0.46856499798877677,
+"spread_cost_eur": 0.0,
+"value_eur": 4832.208176578242,
+"eur_rate": 1.067121982574463,
+"reason": "opw:buy 1% under the week's open",
+"seq": 19
+},
+{
+"type": "trade",
+"ts": "2026-12-17T14:30:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -46.8360941675875,
+"price": 110.09789909,
+"mid": 110.09789909,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6062410543490981
+},
+"fees_eur": 0.5671385118198438,
+"spread_cost_eur": 0.0,
+"value_eur": 4823.957781784278,
+"eur_rate": 1.0689470767974854,
+"reason": "opw:exit target",
+"seq": 20
+},
+{
+"type": "trade",
+"ts": "2026-12-21T17:10:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": 42.24155356229361,
+"price": 121.86899848937988,
+"mid": 121.86899848937988,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.48529969606002643
+},
+"fees_eur": 0.4536581947281795,
+"spread_cost_eur": 0.0,
+"value_eur": 4812.290823458434,
+"eur_rate": 1.0697474479675293,
+"reason": "opw:buy 1% under the week's open",
+"seq": 21
+},
+{
+"type": "trade",
+"ts": "2026-12-22T20:55:00+00:00",
+"inst": "UPRO",
+"kind": "stock",
+"qty": -42.24155356229361,
+"price": 121.86899849,
+"mid": 121.86899849,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5913471741023737
+},
+"fees_eur": 0.5523773654469719,
+"spread_cost_eur": 0.0,
+"value_eur": 4808.686596143085,
+"eur_rate": 1.0705492496490479,
+"reason": "opw:exit target",
+"seq": 22
+}
+],
+"costs": {
+"fx": 1.4858432201184146,
+"commissions": 9.90176602785846,
+"spread_slippage": 4.722612036125426
+},
+"realized": [
+{
+"ts": "2026-10-16T19:55:00+00:00",
+"inst": "UPRO",
+"qty": 34.41656216306365,
+"pnl": -251.34830850370696,
+"ccy": "USD",
+"pnl_eur": -235.5384975739342
+},
+{
+"ts": "2026-10-21T13:35:00+00:00",
+"inst": "UPRO",
+"qty": 34.19685058341206,
+"pnl": 107.92519991215501,
+"ccy": "USD",
+"pnl_eur": 101.13670383940767
+},
+{
+"ts": "2026-10-30T19:55:00+00:00",
+"inst": "UPRO",
+"qty": 35.69204354368724,
+"pnl": -93.40554422881254,
+"ccy": "USD",
+"pnl_eur": -87.53033463284952
+},
+{
+"ts": "2026-11-03T18:30:00+00:00",
+"inst": "UPRO",
+"qty": 35.55852514559576,
+"pnl": -6.285335404797057e-08,
+"ccy": "USD",
+"pnl_eur": -5.8899877496980265e-08
+},
+{
+"ts": "2026-11-16T15:50:00+00:00",
+"inst": "UPRO",
+"qty": 37.46015142827683,
+"pnl": 1.2255016855964994e-07,
+"ccy": "USD",
+"pnl_eur": 1.14841761823699e-07
+},
+{
+"ts": "2026-11-23T14:45:00+00:00",
+"inst": "UPRO",
+"qty": 42.710482655930186,
+"pnl": 3.0030794005854685e-08,
+"ccy": "USD",
+"pnl_eur": 2.8141856785111406e-08
+},
+{
+"ts": "2026-12-01T14:35:00+00:00",
+"inst": "UPRO",
+"qty": 41.026362330938355,
+"pnl": 119.83391275025983,
+"ccy": "USD",
+"pnl_eur": 112.296358529844
+},
+{
+"ts": "2026-12-07T16:55:00+00:00",
+"inst": "UPRO",
+"qty": 43.352966922007255,
+"pnl": 1.189668043163784e-07,
+"ccy": "USD",
+"pnl_eur": 1.1148379122447419e-07
+},
+{
+"ts": "2026-12-17T14:30:00+00:00",
+"inst": "UPRO",
+"qty": 46.8360941675875,
+"pnl": -1.6991815227137741e-07,
+"ccy": "USD",
+"pnl_eur": -1.5895843298476865e-07
+},
+{
+"ts": "2026-12-22T20:55:00+00:00",
+"inst": "UPRO",
+"qty": 42.24155356229361,
+"pnl": 2.619479279243544e-08,
+"ccy": "USD",
+"pnl_eur": 2.446855462373425e-08
+}
+],
+"meta": {
+"state": {
+"week": "2026-12-21",
+"done_day": "2026-12-24"
+},
+"orders": [],
+"order_seq": 23,
+"last_ts": "2026-12-24T17:55:00+00:00",
+"open_buy_fees": {
+"UPRO": -5.551115123125783e-17
+}
+},
+"halted": false,
+"halt_reason": null
+}

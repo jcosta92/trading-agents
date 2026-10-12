@@ -1,0 +1,536 @@
+{
+"agent_id": "crypto_prospect_theory",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 28.679016796274684
+},
+"positions": {
+"BCH_SPOT": {
+"inst_id": "BCH_SPOT",
+"qty": 9.656631952178353,
+"avg_price": 197.61854895729059,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-11-14T00:00:00+00:00",
+"last_mark": 175.51
+},
+"ATOM_SPOT": {
+"inst_id": "ATOM_SPOT",
+"qty": 1792.3739458483662,
+"avg_price": 0.90306216,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-19T00:00:00+00:00",
+"last_mark": 0.9
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-14T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": 10.037923581012626,
+"price": 245.31966,
+"mid": 244.83,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 6.15625
+},
+"fees_eur": 6.15625,
+"spread_cost_eur": 4.915169660678506,
+"value_eur": 2462.5,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-14T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": 1491.8346693629103,
+"price": 1.65065208,
+"mid": 1.6467,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 6.15625
+},
+"fees_eur": 6.15625,
+"spread_cost_eur": 5.895849960095641,
+"value_eur": 2462.5,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-10-24T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": -0.5985259850641964,
+"price": 250.76746,
+"mid": 251.27,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.37522710254636615
+},
+"fees_eur": 0.37522710254636615,
+"spread_cost_eur": 0.3007832485341675,
+"value_eur": 150.09084101854646,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-10-24T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": 92.79495274285027,
+"price": 1.52023984,
+"mid": 1.5166,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.35267646027649563
+},
+"fees_eur": 0.35267646027649563,
+"spread_cost_eur": 0.3377587807915315,
+"value_eur": 141.07058411059825,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-10-31T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": -0.5352968070416354,
+"price": 262.7235,
+"mid": 263.25,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.3515876267120078
+},
+"fees_eur": 0.3515876267120078,
+"spread_cost_eur": 0.2818337689074203,
+"value_eur": 140.6350506848031,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-10-31T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": 100.8594881644117,
+"price": 1.39253408,
+"mid": 1.3892,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.3511256864007498
+},
+"fees_eur": 0.3511256864007498,
+"spread_cost_eur": 0.3362736022991923,
+"value_eur": 140.45027456029993,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-11-07T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": -8.904100788906794,
+"price": 236.03698,
+"mid": 236.51,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 5.2542426495729435
+},
+"fees_eur": 5.2542426495729435,
+"spread_cost_eur": 4.211817755168613,
+"value_eur": 2101.6970598291773,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 7
+},
+{
+"type": "trade",
+"ts": "2026-11-07T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": 2874.732947721973,
+"price": 0.7333658639999999,
+"mid": 0.73161,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 5.270577529938477
+},
+"fees_eur": 5.270577529938477,
+"spread_cost_eur": 5.047640092518723,
+"value_eur": 2108.231011975391,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 8
+},
+{
+"type": "trade",
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": -104.49150084696268,
+"price": 1.2455036,
+"mid": 1.2485,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.32536135118573767
+},
+"fees_eur": 0.32536135118573767,
+"spread_cost_eur": 0.31309833313784,
+"value_eur": 130.14454047429507,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 9
+},
+{
+"type": "trade",
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": -2874.732947721973,
+"price": 0.636788032,
+"mid": 0.63832,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.576488840763585
+},
+"fees_eur": 4.576488840763585,
+"spread_cost_eur": 4.40399888445572,
+"value_eur": 1830.595536305434,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 10
+},
+{
+"type": "trade",
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": 9.694690618514677,
+"price": 201.27174,
+"mid": 200.87,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.878168123875313
+},
+"fees_eur": 4.878168123875313,
+"spread_cost_eur": 3.8947450090819853,
+"value_eur": 1951.2672495501251,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 11
+},
+{
+"type": "trade",
+"ts": "2026-11-21T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": -1580.9976094232095,
+"price": 1.117312,
+"mid": 1.12,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.416169002449663
+},
+"fees_eur": 4.416169002449663,
+"spread_cost_eur": 4.249721574129625,
+"value_eur": 1766.4676009798652,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 12
+},
+{
+"type": "trade",
+"ts": "2026-11-21T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": 3572.8447430204933,
+"price": 0.48835925599999996,
+"mid": 0.48719,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.362079501262498
+},
+"fees_eur": 4.362079501262498,
+"spread_cost_eur": 4.177570152844998,
+"value_eur": 1744.8318005049991,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 13
+},
+{
+"type": "trade",
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": -0.6816163464731743,
+"price": 159.39058,
+"mid": 159.71,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.2716080620046005
+},
+"fees_eur": 0.2716080620046005,
+"spread_cost_eur": 0.2177218933904668,
+"value_eur": 108.6432248018402,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 14
+},
+{
+"type": "trade",
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": 354.4966554730511,
+"price": 0.369414472,
+"mid": 0.36853,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.3273904870183577
+},
+"fees_eur": 0.3273904870183577,
+"spread_cost_eur": 0.31354236585954964,
+"value_eur": 130.95619480734308,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 15
+},
+{
+"type": "trade",
+"ts": "2026-12-12T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": -0.40928643278680366,
+"price": 174.6001,
+"mid": 174.95,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.17865363023304798
+},
+"fees_eur": 0.17865363023304798,
+"spread_cost_eur": 0.14320932283209892,
+"value_eur": 71.4614520932192,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 16
+},
+{
+"type": "trade",
+"ts": "2026-12-12T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": 185.40072957310136,
+"price": 0.37108847999999994,
+"mid": 0.3702,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.17200018732043304
+},
+"fees_eur": 0.17200018732043304,
+"spread_cost_eur": 0.1647248402111034,
+"value_eur": 68.80007492817322,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 17
+},
+{
+"type": "trade",
+"ts": "2026-12-19T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"kind": "crypto_spot",
+"qty": -4112.742128066646,
+"price": 0.43463436800000005,
+"mid": 0.43568,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.468847688948054
+},
+"fees_eur": 4.468847688948054,
+"spread_cost_eur": 4.300414776854431,
+"value_eur": 1787.5390755792218,
+"eur_rate": 1.0,
+"reason": "wb:sell (rebalance)",
+"seq": 18
+},
+{
+"type": "trade",
+"ts": "2026-12-19T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"kind": "crypto_spot",
+"qty": 1.0528441129236528,
+"price": 167.76486,
+"mid": 167.43,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 0.44157561301615195
+},
+"fees_eur": 0.44157561301615195,
+"spread_cost_eur": 0.3525553796536059,
+"value_eur": 176.63024520646078,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 19
+},
+{
+"type": "trade",
+"ts": "2026-12-19T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"kind": "crypto_spot",
+"qty": 1792.3739458483662,
+"price": 0.90306216,
+"mid": 0.9009,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 4.046562717663871
+},
+"fees_eur": 4.046562717663871,
+"spread_cost_eur": 3.875399250755348,
+"value_eur": 1618.6250870655485,
+"eur_rate": 1.0,
+"reason": "wb:buy (rebalance)",
+"seq": 20
+}
+],
+"costs": {
+"commissions": 52.73284226118837,
+"spread_slippage": 47.73382865220057
+},
+"realized": [
+{
+"ts": "2026-10-24T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"qty": 0.5985259850641964,
+"pnl": 3.2606498614327295,
+"ccy": "EUR",
+"pnl_eur": 3.2606498614327295
+},
+{
+"ts": "2026-10-31T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"qty": 0.5352968070416354,
+"pnl": 9.316219982263497,
+"ccy": "EUR",
+"pnl_eur": 9.316219982263497
+},
+{
+"ts": "2026-11-07T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"qty": 8.904100788906794,
+"pnl": -82.6539183111693,
+"ccy": "EUR",
+"pnl_eur": -82.6539183111693
+},
+{
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"qty": 104.49150084696268,
+"pnl": -39.970387074500024,
+"ccy": "EUR",
+"pnl_eur": -39.970387074500024
+},
+{
+"ts": "2026-11-14T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"qty": 2874.732947721973,
+"pnl": -277.63547566995726,
+"ccy": "EUR",
+"pnl_eur": -277.63547566995726
+},
+{
+"ts": "2026-11-21T00:00:00+00:00",
+"inst": "ATOM_SPOT",
+"qty": 1580.9976094232095,
+"pnl": -807.438330142238,
+"ccy": "EUR",
+"pnl_eur": -807.438330142238
+},
+{
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"qty": 0.6816163464731743,
+"pnl": -28.546883265258444,
+"ccy": "EUR",
+"pnl_eur": -28.546883265258444
+},
+{
+"ts": "2026-12-12T00:00:00+00:00",
+"inst": "BCH_SPOT",
+"qty": 0.40928643278680366,
+"pnl": -10.916340392173822,
+"ccy": "EUR",
+"pnl_eur": -10.916340392173822
+},
+{
+"ts": "2026-12-19T00:00:00+00:00",
+"inst": "FIL_SPOT",
+"qty": 4112.742128066646,
+"pnl": -157.0489946612935,
+"ccy": "EUR",
+"pnl_eur": -157.0489946612935
+}
+],
+"meta": {
+"state": {
+"last_target": {
+"BCH_SPOT": 0.4925,
+"ATOM_SPOT": 0.4925
+},
+"started": true
+},
+"order_seq": 20,
+"orders": [],
+"last_ts": "2026-12-25T00:00:00+00:00",
+"open_buy_fees": {
+"BCH_SPOT": 4.770823985510235,
+"ATOM_SPOT": 4.046562717663871,
+"FIL_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

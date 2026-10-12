@@ -1,0 +1,181 @@
+{
+"agent_id": "rsi_directional_trend.AVAX",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4700.063893803529
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-12T20:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": 927.1648512591573,
+"price": 5.3388564,
+"mid": 5.3282,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 9.8802395209583,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-13T00:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": -927.1648512591573,
+"price": 5.2939907999999996,
+"mid": 5.3046,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.271005481623368
+},
+"fees_eur": 12.271005481623368,
+"spread_cost_eur": 9.836477339978844,
+"value_eur": 4908.402192649347,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-19T19:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": 852.6173695140365,
+"price": 5.7287346,
+"mid": 5.7173,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.211046563240116
+},
+"fees_eur": 12.211046563240116,
+"spread_cost_eur": 9.749338573445453,
+"value_eur": 4884.418625296046,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-20T15:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": -852.6173695140365,
+"price": 5.6026722,
+"mid": 5.6139,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.942339083533549
+},
+"fees_eur": 11.942339083533549,
+"spread_cost_eur": 9.57301730142999,
+"value_eur": 4776.935633413419,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-25T17:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": 856.6441686990262,
+"price": 5.5496772,
+"mid": 5.5386,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.885246528854848
+},
+"fees_eur": 11.885246528854848,
+"spread_cost_eur": 9.489218785512765,
+"value_eur": 4754.098611541939,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-26T03:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": -856.6441686990262,
+"price": 5.458062,
+"mid": 5.469,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.689042461744362
+},
+"fees_eur": 11.689042461744362,
+"spread_cost_eur": 9.369973917230237,
+"value_eur": 4675.616984697745,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 6
+}
+],
+"costs": {
+"commissions": 72.37368011899625,
+"spread_slippage": 57.8982654385556
+},
+"realized": [
+{
+"ts": "2026-12-13T00:00:00+00:00",
+"inst": "AVAX_SPOT",
+"qty": 927.1648512591573,
+"pnl": -41.59780735065332,
+"ccy": "EUR",
+"pnl_eur": -41.59780735065332
+},
+{
+"ts": "2026-12-20T15:00:00+00:00",
+"inst": "AVAX_SPOT",
+"qty": 852.6173695140365,
+"pnl": -107.48299188262656,
+"ccy": "EUR",
+"pnl_eur": -107.48299188262656
+},
+{
+"ts": "2026-12-26T03:00:00+00:00",
+"inst": "AVAX_SPOT",
+"qty": 856.6441686990262,
+"pnl": -78.48162684419475,
+"ccy": "EUR",
+"pnl_eur": -78.48162684419475
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-26T22:00:00+00:00",
+"order_seq": 37,
+"open_buy_fees": {
+"AVAX_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}
