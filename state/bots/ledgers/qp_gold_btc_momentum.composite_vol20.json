@@ -1,0 +1,158 @@
+{
+"agent_id": "qp_gold_btc_momentum.composite_vol20",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 2698.852231798174,
+"USD": 2226.996623350063
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-14T19:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 2301.147768201826,
+"amount_to": 2454.868686989753,
+"rate": 1.067121982574463,
+"fee_rate": 0.0003,
+"fee_eur": 0.690344330460448,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-14T19:55:00+00:00",
+"inst": "IBIT",
+"kind": "stock",
+"qty": 53.07490398572222,
+"price": 46.24311122131348,
+"mid": 46.220001220703125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5199989174662683
+},
+"fees_eur": 0.4872909807478201,
+"spread_cost_eur": 1.1494103612646849,
+"value_eur": 2299.9701328906176,
+"eur_rate": 1.067121982574463,
+"reason": "wb:buy (rebalance)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-10-21T19:55:00+00:00",
+"inst": "IBIT",
+"kind": "stock",
+"qty": -19.0899930105269,
+"price": 47.8160801525116,
+"mid": 47.84000015258789,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4299491055123038
+},
+"fees_eur": 0.40290530279869136,
+"spread_cost_eur": 0.4279104373489689,
+"value_eur": 855.3929642608084,
+"eur_rate": 1.067121982574463,
+"reason": "wb:sell (rebalance)",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-11-11T20:55:00+00:00",
+"inst": "IBIT",
+"kind": "stock",
+"qty": -16.70195661523727,
+"price": 42.1938926525116,
+"mid": 42.21500015258789,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.41801361066751563
+},
+"fees_eur": 0.3917205506900398,
+"spread_cost_eur": 0.33036199824111423,
+"value_eur": 660.3936344840994,
+"eur_rate": 1.067121982574463,
+"reason": "wb:sell (rebalance)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-11-18T20:55:00+00:00",
+"inst": "IBIT",
+"kind": "stock",
+"qty": -17.28295435995805,
+"price": 35.33732204246521,
+"mid": 35.35499954223633,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.4179384092906448
+},
+"fees_eur": 0.3916500794804697,
+"spread_cost_eur": 0.2863022472888458,
+"value_eur": 572.3181923304156,
+"eur_rate": 1.067121982574463,
+"reason": "wb:sell (rebalance)",
+"seq": 5
+}
+],
+"costs": {
+"fx": 0.690344330460448,
+"commissions": 1.6735669137170208,
+"spread_slippage": 2.1939850441436137
+},
+"realized": [
+{
+"ts": "2026-10-21T19:55:00+00:00",
+"inst": "IBIT",
+"qty": 19.0899930105269,
+"pnl": 30.027965902348196,
+"ccy": "USD",
+"pnl_eur": 28.139206569341635
+},
+{
+"ts": "2026-11-11T20:55:00+00:00",
+"inst": "IBIT",
+"qty": 16.70195661523727,
+"pnl": -67.62987286174209,
+"ccy": "USD",
+"pnl_eur": -63.37595323318431
+},
+{
+"ts": "2026-11-18T20:55:00+00:00",
+"inst": "IBIT",
+"qty": 17.28295435995805,
+"pnl": -188.48425663735898,
+"ccy": "USD",
+"pnl_eur": -176.6285951514514
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-18",
+"last_target": {},
+"started": true
+},
+"last_ts": "2026-12-18T20:55:00+00:00",
+"order_seq": 4,
+"orders": [],
+"open_buy_fees": {
+"IBIT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

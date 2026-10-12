@@ -1,0 +1,101 @@
+{
+"agent_id": "elder_ray.EEM",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 47.912405134293294,
+"USD": 5272.055398087104
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-17T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4952.087594865707,
+"amount_to": 5312.944659325129,
+"rate": 1.0731916427612305,
+"fee_rate": 0.0003,
+"fee_eur": 1.4856262784596765,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-17T20:55:00+00:00",
+"inst": "EEM",
+"kind": "stock",
+"qty": 92.42199720192902,
+"price": 57.47872576332092,
+"mid": 57.45000076293945,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6460276570377786
+},
+"fees_eur": 0.6019685872465468,
+"spread_cost_eur": 2.4737631184402367,
+"value_eur": 4950.0,
+"eur_rate": 1.0731916427612305,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-18T20:55:00+00:00",
+"inst": "EEM",
+"kind": "stock",
+"qty": -92.42199720192902,
+"price": 57.05146183013916,
+"mid": 57.08000183105469,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.7546475439777789
+},
+"fees_eur": 0.7072556593639353,
+"spread_cost_eur": 2.472074758901433,
+"value_eur": 4941.677443044063,
+"eur_rate": 1.067008137702942,
+"reason": "sbx:exit (exit)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.4856262784596765,
+"commissions": 1.3092242466104822,
+"spread_slippage": 4.94583787734167
+},
+"realized": [
+{
+"ts": "2026-12-18T20:55:00+00:00",
+"inst": "EEM",
+"qty": 92.42199720192902,
+"pnl": -39.48858603700942,
+"ccy": "USD",
+"pnl_eur": -37.00870184741098
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-18",
+"pos": {}
+},
+"last_ts": "2026-12-18T20:55:00+00:00",
+"orders": [],
+"order_seq": 2,
+"open_buy_fees": {
+"EEM": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

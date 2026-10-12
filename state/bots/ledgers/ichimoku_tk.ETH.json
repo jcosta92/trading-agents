@@ -1,0 +1,85 @@
+{
+"agent_id": "ichimoku_tk.ETH",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4835.983306724254
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-13T08:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 3.571683583451697,
+"price": 1385.9010419999997,
+"mid": 1385.07,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.968219068558142,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-14T20:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -3.571683583451697,
+"price": 1346.8114279999998,
+"mid": 1347.62,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.025960668481842
+},
+"fees_eur": 12.025960668481842,
+"spread_cost_eur": 2.887963338439206,
+"value_eur": 4810.384267392737,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.400960668481844,
+"spread_slippage": 5.856182406997348
+},
+"realized": [
+{
+"ts": "2026-12-14T20:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 3.571683583451697,
+"pnl": -139.61573260726357,
+"ccy": "EUR",
+"pnl_eur": -139.61573260726357
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-19T08:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"ETH_SPOT": -1.7763568394002505e-15
+}
+},
+"halted": false,
+"halt_reason": null
+}

@@ -1,0 +1,131 @@
+{
+"agent_id": "lean_macd_trend.BTC",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 28.770026122491892
+},
+"positions": {
+"BTC_SPOT": {
+"inst_id": "BTC_SPOT",
+"qty": 0.08574843321391439,
+"avg_price": 44141.059499999996,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-14T00:00:00+00:00",
+"last_mark": 42845.0
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-30T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": 0.09025697308963733,
+"price": 54843.407999999996,
+"mid": 54816.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.473763118440402,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": -0.09025697308963733,
+"price": 42047.965500000006,
+"mid": 42069.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.487805226518748
+},
+"fees_eur": 9.487805226518748,
+"spread_cost_eur": 1.8985103004534616,
+"value_eur": 3795.1220906074996,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-14T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"kind": "crypto_spot",
+"qty": 0.08574843321391439,
+"price": 44141.059499999996,
+"mid": 44119.0,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.462566731317928
+},
+"fees_eur": 9.462566731317928,
+"spread_cost_eur": 1.89156756248198,
+"value_eur": 3785.026692527171,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+}
+],
+"costs": {
+"commissions": 31.325371957836676,
+"spread_slippage": 6.263840981375844
+},
+"realized": [
+{
+"ts": "2026-12-05T00:00:00+00:00",
+"inst": "BTC_SPOT",
+"qty": 0.09025697308963733,
+"pnl": -1154.877909392501,
+"ccy": "EUR",
+"pnl_eur": -1154.877909392501
+}
+],
+"meta": {
+"state": {
+"pos": {
+"BTC_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 44141.0595,
+"entry_ts": "2026-12-14T00:00:00+00:00",
+"hi": 44515.0,
+"bars": 5,
+"hic": 44141.0595
+}
+}
+},
+"orders": [],
+"last_ts": "2026-12-18T00:00:00+00:00",
+"order_seq": 3,
+"open_buy_fees": {
+"BTC_SPOT": 9.462566731317926
+}
+},
+"halted": false,
+"halt_reason": null
+}

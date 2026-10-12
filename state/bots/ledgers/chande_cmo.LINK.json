@@ -1,0 +1,85 @@
+{
+"agent_id": "chande_cmo.LINK",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4325.5457497909465
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-15T00:00:00+00:00",
+"inst": "LINK_SPOT",
+"kind": "crypto_spot",
+"qty": 612.054176275876,
+"price": 8.08751936,
+"mid": 8.0746,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.9073482428113255,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-17T16:00:00+00:00",
+"inst": "LINK_SPOT",
+"kind": "crypto_spot",
+"qty": -612.054176275876,
+"price": 7.0233446399999995,
+"mid": 7.0346,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.746668545841972
+},
+"fees_eur": 10.746668545841972,
+"spread_cost_eur": 6.888890093488881,
+"value_eur": 4298.667418336789,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 23.12166854584197,
+"spread_slippage": 14.796238336300206
+},
+"realized": [
+{
+"ts": "2026-12-17T16:00:00+00:00",
+"inst": "LINK_SPOT",
+"qty": 612.054176275876,
+"pnl": -651.3325816632113,
+"ccy": "EUR",
+"pnl_eur": -651.3325816632113
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-19T14:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"LINK_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

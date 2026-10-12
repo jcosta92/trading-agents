@@ -1,0 +1,101 @@
+{
+"agent_id": "pring_kst.SPY",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.16960860431573,
+"USD": 5074.133930081231
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-04T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.830391395684,
+"amount_to": 5362.739816994008,
+"rate": 1.0833063125610352,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855491174175768,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-04T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": 7.358669023999647,
+"price": 728.7141505737304,
+"mid": 728.3499755859375,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.37356981688387086
+},
+"fees_eur": 0.3448422782663545,
+"spread_cost_eur": 2.4737631184404587,
+"value_eur": 4950.0,
+"eur_rate": 1.0833063125610352,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-15T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": -7.358669023999647,
+"price": 689.6100395812989,
+"mid": 689.9550170898438,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.47810682484413597
+},
+"fees_eur": 0.4438743585332031,
+"spread_cost_eur": 2.3568132204620955,
+"value_eur": 4711.269627704797,
+"eur_rate": 1.0771219730377197,
+"reason": "sbx:exit (exit)",
+"seq": 3
+}
+],
+"costs": {
+"fx": 1.4855491174175768,
+"commissions": 0.7887166367995576,
+"spread_slippage": 4.830576338902555
+},
+"realized": [
+{
+"ts": "2026-12-15T20:55:00+00:00",
+"inst": "SPY",
+"qty": 7.358669023999647,
+"pnl": -287.7542102710499,
+"ccy": "USD",
+"pnl_eur": -267.1509981915233
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-18",
+"pos": {}
+},
+"last_ts": "2026-12-18T20:55:00+00:00",
+"orders": [],
+"order_seq": 2,
+"open_buy_fees": {
+"SPY": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

@@ -1,0 +1,149 @@
+{
+"agent_id": "raschke_8020.DIA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 48.16120202863476,
+"USD": 5465.603925825986
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-08T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4951.838797971365,
+"amount_to": 5380.233826441363,
+"rate": 1.0868383646011353,
+"fee_rate": 0.0003,
+"fee_eur": 1.4855516393918151,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-08T20:55:00+00:00",
+"inst": "DIA",
+"kind": "stock",
+"qty": 10.590591865286363,
+"price": 507.98387599182126,
+"mid": 507.7300109863281,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3839216657445122
+},
+"fees_eur": 0.3532463319744972,
+"spread_cost_eur": 2.47376311844054,
+"value_eur": 4949.999999999999,
+"eur_rate": 1.0868383646011353,
+"reason": "sbe:buy",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "DIA",
+"kind": "stock",
+"qty": -10.590591865286363,
+"price": 506.9663912200928,
+"mid": 507.2200012207031,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.49452459300439167
+},
+"fees_eur": 0.4539241604551378,
+"spread_cost_eur": 2.4653694590833823,
+"value_eur": 4928.273548708521,
+"eur_rate": 1.0894432067871094,
+"reason": "sbx:time stop (1 bars)",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-16T20:55:00+00:00",
+"inst": "DIA",
+"kind": "stock",
+"qty": 11.170072127759132,
+"price": 480.3700698852539,
+"mid": 480.1300048828125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3857777410252125
+},
+"fees_eur": 0.36155088925161893,
+"spread_cost_eur": 2.513142400576026,
+"value_eur": 5028.797943553103,
+"eur_rate": 1.067008137702942,
+"reason": "sbe:buy",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-17T20:55:00+00:00",
+"inst": "DIA",
+"kind": "stock",
+"qty": -11.170072127759132,
+"price": 489.13531488037114,
+"mid": 489.3800048828125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.49832948202263966
+},
+"fees_eur": 0.4643434240137022,
+"spread_cost_eur": 2.546800466298116,
+"value_eur": 5091.054132130908,
+"eur_rate": 1.0731916427612305,
+"reason": "sbx:time stop (1 bars)",
+"seq": 5
+}
+],
+"costs": {
+"fx": 1.4855516393918151,
+"commissions": 1.6330648056949562,
+"spread_slippage": 9.999075444398065
+},
+"realized": [
+{
+"ts": "2026-12-09T20:55:00+00:00",
+"inst": "DIA",
+"qty": 10.590591865286363,
+"pnl": -10.775765946520051,
+"ccy": "USD",
+"pnl_eur": -9.891076358444602
+},
+{
+"ts": "2026-12-17T20:55:00+00:00",
+"inst": "DIA",
+"qty": 11.170072127759132,
+"pnl": 97.9084188129395,
+"ccy": "USD",
+"pnl_eur": 91.23106713823218
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-18",
+"pos": {}
+},
+"last_ts": "2026-12-18T20:55:00+00:00",
+"orders": [],
+"order_seq": 4,
+"open_buy_fees": {
+"DIA": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

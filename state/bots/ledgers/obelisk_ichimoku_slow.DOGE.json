@@ -1,0 +1,191 @@
+{
+"agent_id": "obelisk_ichimoku_slow.DOGE",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 34.37359416190097
+},
+"positions": {
+"DOGE_SPOT": {
+"inst_id": "DOGE_SPOT",
+"qty": 96355.2919250412,
+"avg_price": 0.0469329728,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-19T08:00:00+00:00",
+"last_mark": 0.046796
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-29T18:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": 69429.94130115044,
+"price": 0.0712948896,
+"mid": 0.071181,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.907348242811505,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-29T21:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": -69429.94130115044,
+"price": 0.06722127359999999,
+"mid": 0.067329,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.667922700591433
+},
+"fees_eur": 11.667922700591433,
+"spread_cost_eur": 7.479437628584792,
+"value_eur": 4667.169080236573,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-01T02:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": 85475.8219897845,
+"price": 0.054356832,
+"mid": 0.05427,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.615487239901555
+},
+"fees_eur": 11.615487239901555,
+"spread_cost_eur": 7.4220365750171355,
+"value_eur": 4646.194895960622,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": -85475.8219897845,
+"price": 0.053160806399999996,
+"mid": 0.053246,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.359909061699492
+},
+"fees_eur": 11.359909061699492,
+"spread_cost_eur": 7.281992988269359,
+"value_eur": 4543.963624679796,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-19T08:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": 96355.2919250412,
+"price": 0.0469329728,
+"mid": 0.046858,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.305600737635045
+},
+"fees_eur": 11.305600737635045,
+"spread_cost_eur": 7.224026030438044,
+"value_eur": 4522.240295054018,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+}
+],
+"costs": {
+"commissions": 58.323919739827524,
+"spread_slippage": 37.314841465120836
+},
+"realized": [
+{
+"ts": "2026-10-29T21:00:00+00:00",
+"inst": "DOGE_SPOT",
+"qty": 69429.94130115044,
+"pnl": -282.8309197634274,
+"ccy": "EUR",
+"pnl_eur": -282.8309197634274
+},
+{
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "DOGE_SPOT",
+"qty": 85475.8219897845,
+"pnl": -102.23127128082558,
+"ccy": "EUR",
+"pnl_eur": -102.23127128082558
+}
+],
+"meta": {
+"state": {
+"pos": {
+"DOGE_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 0.04693297,
+"entry_ts": "2026-12-19T08:00:00+00:00",
+"hi": 0.047416,
+"bars": 7,
+"hic": 0.047233
+}
+}
+},
+"orders": [
+{
+"id": 59,
+"inst": "DOGE_SPOT",
+"side": "sell",
+"type": "stop",
+"price": 0.0004693297000000004,
+"qty": 96355.2919250412,
+"eur": null,
+"tag": "sbx:stop",
+"placed": "2026-12-19T14:00:00+00:00"
+}
+],
+"last_ts": "2026-12-19T14:00:00+00:00",
+"order_seq": 59,
+"open_buy_fees": {
+"DOGE_SPOT": 11.305600737635045
+}
+},
+"halted": false,
+"halt_reason": null
+}

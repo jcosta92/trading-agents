@@ -1,0 +1,85 @@
+{
+"agent_id": "chande_cmo.DOGE",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 3702.2191881357194
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-08T23:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": 79713.74321360671,
+"price": 0.0620971968,
+"mid": 0.061998,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.9073482428114685,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-19T03:00:00+00:00",
+"inst": "DOGE_SPOT",
+"kind": "crypto_spot",
+"qty": -79713.74321360671,
+"price": 0.046087142399999996,
+"mid": 0.046161,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.184446586806315
+},
+"fees_eur": 9.184446586806315,
+"spread_cost_eur": 5.887465760773648,
+"value_eur": 3673.7786347225256,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 21.559446586806317,
+"spread_slippage": 13.794814003585117
+},
+"realized": [
+{
+"ts": "2026-12-19T03:00:00+00:00",
+"inst": "DOGE_SPOT",
+"qty": 79713.74321360671,
+"pnl": -1276.2213652774742,
+"ccy": "EUR",
+"pnl_eur": -1276.2213652774742
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-19T14:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"DOGE_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

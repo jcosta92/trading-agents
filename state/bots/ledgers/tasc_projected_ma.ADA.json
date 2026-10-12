@@ -1,0 +1,227 @@
+{
+"agent_id": "tasc_projected_ma.ADA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 32.12317687745561
+},
+"positions": {
+"ADA_SPOT": {
+"inst_id": "ADA_SPOT",
+"qty": 35697.30147048906,
+"avg_price": 0.11838912,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-18T00:00:00+00:00",
+"last_mark": 0.12289
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-05T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 28145.6384290517,
+"price": 0.175870944,
+"mid": 0.17559,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.907348242811647,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-06T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -28145.6384290517,
+"price": 0.16064256,
+"mid": 0.1609,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.303468525193109
+},
+"fees_eur": 11.303468525193109,
+"spread_cost_eur": 7.245813157175005,
+"value_eur": 4521.387410077244,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-28T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 33144.37242644868,
+"price": 0.135836992,
+"mid": 0.13562,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.255579630341325
+},
+"fees_eur": 11.255579630341325,
+"spread_cost_eur": 7.192063661559925,
+"value_eur": 4502.23185213653,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-11-29T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -33144.37242644868,
+"price": 0.13301683199999997,
+"mid": 0.13323,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.02189854698589
+},
+"fees_eur": 11.02189854698589,
+"spread_cost_eur": 7.0653195814016625,
+"value_eur": 4408.759418794356,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-12-02T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 32085.478876749108,
+"price": 0.13674844800000002,
+"mid": 0.13653,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.969098599330563
+},
+"fees_eur": 10.969098599330563,
+"spread_cost_eur": 7.009008689668409,
+"value_eur": 4387.639439732225,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -32085.478876749108,
+"price": 0.13233792,
+"mid": 0.13255,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.615313841882282
+},
+"fees_eur": 10.615313841882282,
+"spread_cost_eur": 6.804688360181059,
+"value_eur": 4246.125536752913,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-12-18T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 35697.30147048906,
+"price": 0.11838912,
+"mid": 0.1182,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.565430268664764
+},
+"fees_eur": 10.565430268664764,
+"spread_cost_eur": 6.751073654098925,
+"value_eur": 4226.172107465905,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 7
+}
+],
+"costs": {
+"commissions": 78.10578941239794,
+"spread_slippage": 49.97531534689663
+},
+"realized": [
+{
+"ts": "2026-11-06T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 28145.6384290517,
+"pnl": -428.6125899227564,
+"ccy": "EUR",
+"pnl_eur": -428.6125899227564
+},
+{
+"ts": "2026-11-29T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 33144.37242644868,
+"pnl": -93.47243334217404,
+"ccy": "EUR",
+"pnl_eur": -93.47243334217404
+},
+{
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 32085.478876749108,
+"pnl": -141.51390297931127,
+"ccy": "EUR",
+"pnl_eur": -141.51390297931127
+}
+],
+"meta": {
+"state": {
+"pos": {
+"ADA_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 0.11838912,
+"entry_ts": "2026-12-18T00:00:00+00:00",
+"hi": 0.12406,
+"bars": 1,
+"hic": 0.12289
+}
+}
+},
+"orders": [],
+"last_ts": "2026-12-18T00:00:00+00:00",
+"order_seq": 7,
+"open_buy_fees": {
+"ADA_SPOT": 10.565430268664764
+}
+},
+"halted": false,
+"halt_reason": null
+}
