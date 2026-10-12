@@ -1,0 +1,250 @@
+{
+"agent_id": "fott.ETH",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 20.711331866729942
+},
+"positions": {
+"ETH_SPOT": {
+"inst_id": "ETH_SPOT",
+"qty": 2.1019483528809384,
+"avg_price": 1296.3273299999998,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-05T05:00:00+00:00",
+"last_mark": 1222.7
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-10-13T07:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 2.1843610910393823,
+"price": 2266.10885,
+"mid": 2264.75,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.968219068559028,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-14T15:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -2.1843610910393823,
+"price": 1664.5906507471498,
+"mid": 1665.59000475,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.090167624999998
+},
+"fees_eur": 9.090167624999998,
+"spread_cost_eur": 2.1829500000003677,
+"value_eur": 3636.067049999999,
+"eur_rate": 1.0,
+"reason": "sbx:stop",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-11-15T07:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 2.224705417488287,
+"price": 1630.757868,
+"mid": 1629.78,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.069889658878123
+},
+"fees_eur": 9.069889658878123,
+"spread_cost_eur": 2.175468237188312,
+"value_eur": 3627.955863551249,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-11-16T14:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -2.224705417488287,
+"price": 1678.1208907060586,
+"mid": 1678.1208907060586,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 5.599986955131058
+},
+"fees_eur": 5.599986955131058,
+"spread_cost_eur": 0.0,
+"value_eur": 3733.3246367540387,
+"eur_rate": 1.0,
+"reason": "sbx:take profit",
+"seq": 4
+},
+{
+"type": "trade",
+"ts": "2026-11-16T15:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 2.2157594910118217,
+"price": 1677.8661159999997,
+"mid": 1676.86,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 9.294369427935354
+},
+"fees_eur": 9.294369427935354,
+"spread_cost_eur": 2.2293110760583903,
+"value_eur": 3717.7477711741417,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-04T23:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -2.2157594910118217,
+"price": 1232.491656302844,
+"mid": 1233.23159526,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 6.8272627126147665
+},
+"fees_eur": 6.8272627126147665,
+"spread_cost_eur": 1.6395267670878582,
+"value_eur": 2730.9050850459066,
+"eur_rate": 1.0,
+"reason": "sbx:stop",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-12-05T05:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 2.1019483528809384,
+"price": 1296.3273299999998,
+"mid": 1295.55,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 6.812032740220111
+},
+"fees_eur": 6.812032740220111,
+"spread_cost_eur": 1.633907513144714,
+"value_eur": 2724.8130960880444,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 7
+}
+],
+"costs": {
+"commissions": 59.06870911977942,
+"spread_slippage": 12.829382662038672
+},
+"realized": [
+{
+"ts": "2026-11-14T15:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 2.1843610910393823,
+"pnl": -1313.9329500000006,
+"ccy": "EUR",
+"pnl_eur": -1313.9329500000006
+},
+{
+"ts": "2026-11-16T14:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 2.224705417488287,
+"pnl": 105.36877320278954,
+"ccy": "EUR",
+"pnl_eur": 105.36877320278954
+},
+{
+"ts": "2026-12-04T23:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 2.2157594910118217,
+"pnl": -986.842686128235,
+"ccy": "EUR",
+"pnl_eur": -986.842686128235
+}
+],
+"meta": {
+"state": {
+"pos": {
+"ETH_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 1296.32733,
+"entry_ts": "2026-12-05T05:00:00+00:00",
+"hi": 1317.74,
+"bars": 16,
+"hic": 1304.39
+}
+}
+},
+"orders": [
+{
+"id": 2527,
+"inst": "ETH_SPOT",
+"side": "sell",
+"type": "stop",
+"price": 952.80058755,
+"qty": 2.1019483528809384,
+"eur": null,
+"tag": "sbx:stop",
+"placed": "2026-12-05T20:00:00+00:00"
+},
+{
+"id": 2528,
+"inst": "ETH_SPOT",
+"side": "sell",
+"type": "limit",
+"price": 1333.9772975212818,
+"qty": 2.1019483528809384,
+"eur": null,
+"tag": "sbx:take profit",
+"placed": "2026-12-05T20:00:00+00:00"
+}
+],
+"last_ts": "2026-12-05T20:00:00+00:00",
+"order_seq": 2528,
+"open_buy_fees": {
+"ETH_SPOT": 6.812032740220111
+}
+},
+"halted": false,
+"halt_reason": null
+}

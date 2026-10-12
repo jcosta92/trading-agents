@@ -1,0 +1,85 @@
+{
+"agent_id": "wyckoff_spring.ETH",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4522.737585767309
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-03T16:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": 3.313774269265984,
+"price": 1493.7649935631998,
+"mid": 1492.869272,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 2.968219068558578,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy stop",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-04T20:00:00+00:00",
+"inst": "ETH_SPOT",
+"kind": "crypto_spot",
+"qty": -3.313774269265984,
+"price": 1356.8677598661159,
+"mid": 1357.6823692876885,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.240883673602278
+},
+"fees_eur": 11.240883673602278,
+"spread_cost_eur": 2.6994317407090636,
+"value_eur": 4496.353469440911,
+"eur_rate": 1.0,
+"reason": "sbx:stop",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 23.615883673602276,
+"spread_slippage": 5.667650809267641
+},
+"realized": [
+{
+"ts": "2026-12-04T20:00:00+00:00",
+"inst": "ETH_SPOT",
+"qty": 3.313774269265984,
+"pnl": -453.646530559089,
+"ccy": "EUR",
+"pnl_eur": -453.646530559089
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-05T16:00:00+00:00",
+"order_seq": 16,
+"open_buy_fees": {
+"ETH_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

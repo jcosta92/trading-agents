@@ -1,0 +1,133 @@
+{
+"agent_id": "ehlers_zero_lag.ADA",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4437.904338167987
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-04T16:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 28021.163756632013,
+"price": 0.176652192,
+"mid": 0.17637,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 7.9073482428119055,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-05T16:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -28021.163756632013,
+"price": 0.16178073599999998,
+"mid": 0.16204,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.33321124031113
+},
+"fees_eur": 11.33321124031113,
+"spread_cost_eur": 7.264879000199696,
+"value_eur": 4533.284496124452,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-01T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": 33358.7689898627,
+"price": 0.13531616,
+"mid": 0.1351,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.284951305088248
+},
+"fees_eur": 11.284951305088248,
+"spread_cost_eur": 7.210831504848488,
+"value_eur": 4513.980522035299,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"kind": "crypto_spot",
+"qty": -33358.7689898627,
+"price": 0.13233792,
+"mid": 0.13255,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.036575254697327
+},
+"fees_eur": 11.036575254697327,
+"spread_cost_eur": 7.074727727370194,
+"value_eur": 4414.630101878931,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 4
+}
+],
+"costs": {
+"commissions": 46.029737800096704,
+"spread_slippage": 29.457786475230286
+},
+"realized": [
+{
+"ts": "2026-11-05T16:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 28021.163756632013,
+"pnl": -416.7155038755486,
+"ccy": "EUR",
+"pnl_eur": -416.7155038755486
+},
+{
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "ADA_SPOT",
+"qty": 33358.7689898627,
+"pnl": -99.35042015636846,
+"ccy": "EUR",
+"pnl_eur": -99.35042015636846
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-05T16:00:00+00:00",
+"order_seq": 4,
+"open_buy_fees": {
+"ADA_SPOT": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

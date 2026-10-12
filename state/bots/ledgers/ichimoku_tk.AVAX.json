@@ -1,0 +1,85 @@
+{
+"agent_id": "ichimoku_tk.AVAX",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4790.6673363394775
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-12-01T12:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": 812.6399895509272,
+"price": 6.0912582,
+"mid": 6.0791,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 9.88023952095809,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "AVAX_SPOT",
+"kind": "crypto_spot",
+"qty": -812.6399895509272,
+"price": 5.8635494,
+"mid": 5.8753,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 11.912386807868366
+},
+"fees_eur": 11.912386807868366,
+"spread_cost_eur": 9.54900746121717,
+"value_eur": 4764.954723147346,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+}
+],
+"costs": {
+"commissions": 24.287386807868366,
+"spread_slippage": 19.42924698217526
+},
+"realized": [
+{
+"ts": "2026-12-03T00:00:00+00:00",
+"inst": "AVAX_SPOT",
+"qty": 812.6399895509272,
+"pnl": -185.04527685265438,
+"ccy": "EUR",
+"pnl_eur": -185.04527685265438
+}
+],
+"meta": {
+"state": {
+"pos": {}
+},
+"orders": [],
+"last_ts": "2026-12-05T16:00:00+00:00",
+"order_seq": 2,
+"open_buy_fees": {
+"AVAX_SPOT": 1.7763568394002505e-15
+}
+},
+"halted": false,
+"halt_reason": null
+}

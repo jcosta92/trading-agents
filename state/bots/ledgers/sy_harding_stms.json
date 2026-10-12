@@ -1,0 +1,205 @@
+{
+"agent_id": "sy_harding_stms",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 72.40174685689506,
+"USD": 420.4536731938572
+},
+"positions": {
+"SPY": {
+"inst_id": "SPY",
+"qty": 6.720093280523658,
+"avg_price": 739.5195994262695,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-12-01T20:55:00+00:00",
+"last_mark": 728.1400146484375
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-10-12T19:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4926.969422158256,
+"amount_to": 5403.720818405465,
+"rate": 1.0970927476882935,
+"fee_rate": 0.0003,
+"fee_eur": 1.4780908266475308,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-10-12T19:55:00+00:00",
+"inst": "BIL",
+"kind": "stock",
+"qty": 59.018432912879256,
+"price": 91.55074975204467,
+"mid": 91.50499725341797,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.5390360406199523
+},
+"fees_eur": 0.4913313316087141,
+"spread_cost_eur": 2.4612693653167237,
+"value_eur": 4925.0,
+"eur_rate": 1.0970927476882935,
+"reason": "wb:buy (rebalance)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-10-13T19:55:00+00:00",
+"inst": "BIL",
+"kind": "stock",
+"qty": -5.24401561991338,
+"price": 91.46924188995362,
+"mid": 91.51499938964844,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3766777043747611
+},
+"fees_eur": 0.3433417139694583,
+"spread_cost_eur": 0.21871719016774413,
+"value_eur": 437.21566314540536,
+"eur_rate": 1.0970927476882935,
+"reason": "wb:sell (rebalance)",
+"seq": 3
+},
+{
+"type": "trade",
+"ts": "2026-12-01T20:55:00+00:00",
+"inst": "BIL",
+"kind": "stock",
+"qty": -53.77441729296588,
+"price": 91.33930963516237,
+"mid": 91.38500213623047,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.623420852511766
+},
+"fees_eur": 0.5739835663175351,
+"spread_cost_eur": 2.2622405217404187,
+"value_eur": 4522.218802960279,
+"eur_rate": 1.086130142211914,
+"reason": "wb:sell (rebalance)",
+"seq": 4
+},
+{
+"type": "fx",
+"ts": "2026-12-01T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 0.6288309848490978,
+"amount_to": 0.6827873893153082,
+"rate": 1.086130142211914,
+"fee_rate": 0.0003,
+"fee_eur": 0.00018864929545470144,
+"reason": "FX for stock purchase",
+"seq": 5
+},
+{
+"type": "trade",
+"ts": "2026-12-01T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": 7.289453355503634,
+"price": 739.5195994262695,
+"mid": 739.1500244140625,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.3733481190976781
+},
+"fees_eur": 0.3437416057134288,
+"spread_cost_eur": 2.4803655732782643,
+"value_eur": 4963.211512130882,
+"eur_rate": 1.086130142211914,
+"reason": "wb:buy (rebalance)",
+"seq": 6
+},
+{
+"type": "trade",
+"ts": "2026-12-02T20:55:00+00:00",
+"inst": "SPY",
+"kind": "stock",
+"qty": -0.569360074979976,
+"price": 739.1002357177734,
+"mid": 739.469970703125,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.36049243213205623
+},
+"fees_eur": 0.33255426884003964,
+"spread_cost_eur": 0.19419763282709074,
+"value_eur": 388.2010680213611,
+"eur_rate": 1.0840108394622803,
+"reason": "wb:sell (rebalance)",
+"seq": 7
+}
+],
+"costs": {
+"fx": 1.4782794759429856,
+"commissions": 2.084952486449176,
+"spread_slippage": 7.616790283330243
+},
+"realized": [
+{
+"ts": "2026-10-13T19:55:00+00:00",
+"inst": "BIL",
+"qty": 5.24401561991338,
+"pnl": -0.42742850195118093,
+"ccy": "USD",
+"pnl_eur": -0.3896010641322935
+},
+{
+"ts": "2026-12-01T20:55:00+00:00",
+"inst": "BIL",
+"qty": 53.77441729296588,
+"pnl": -11.370069077702322,
+"ccy": "USD",
+"pnl_eur": -10.46842237022082
+},
+{
+"ts": "2026-12-02T20:55:00+00:00",
+"inst": "SPY",
+"qty": 0.569360074979976,
+"pnl": -0.23876895251316754,
+"ccy": "USD",
+"pnl_eur": -0.22026435882468484
+}
+],
+"meta": {
+"state": {
+"done_day": "2026-12-04",
+"last_target": {
+"SPY": 0.985
+},
+"started": true
+},
+"last_ts": "2026-12-04T20:55:00+00:00",
+"order_seq": 5,
+"orders": [],
+"open_buy_fees": {
+"BIL": 0.0,
+"SPY": 0.34418687713395885
+}
+},
+"halted": false,
+"halt_reason": null
+}

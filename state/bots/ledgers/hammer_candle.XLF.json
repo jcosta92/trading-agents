@@ -1,0 +1,110 @@
+{
+"agent_id": "hammer_candle.XLF",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 47.91516494098869,
+"USD": -2.731148640577885e-14
+},
+"positions": {
+"XLF": {
+"inst_id": "XLF",
+"qty": 94.38257554808342,
+"avg_price": 57.093531126022334,
+"currency": "USD",
+"multiplier": 1.0,
+"kind": "stock",
+"opened": "2026-11-30T20:55:00+00:00",
+"last_mark": 56.439998626708984
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-11-30T20:55:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 4952.084835059011,
+"amount_to": 5389.286822198136,
+"rate": 1.0886130332946777,
+"fee_rate": 0.0003,
+"fee_eur": 1.4856254505175457,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-30T20:55:00+00:00",
+"inst": "XLF",
+"kind": "stock",
+"qty": 94.38257554808342,
+"price": 57.093531126022334,
+"mid": 57.064998626708984,
+"ccy": "USD",
+"multiplier": 1.0,
+"fees": {
+"USD": 0.6523073894805111
+},
+"fees_eur": 0.5992096084926603,
+"spread_cost_eur": 2.4737631184403908,
+"value_eur": 4950.000000000001,
+"eur_rate": 1.0886130332946777,
+"reason": "sbe:buy",
+"seq": 2
+}
+],
+"costs": {
+"fx": 1.4856254505175457,
+"commissions": 0.5992096084926603,
+"spread_slippage": 2.4737631184403908
+},
+"realized": [],
+"meta": {
+"state": {
+"done_day": "2026-12-04",
+"pos": {
+"XLF": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 57.09353113,
+"entry_ts": "2026-11-30T20:55:00+00:00",
+"hi": 57.56010055541992,
+"bars": 4,
+"hic": 57.2400016784668
+}
+}
+},
+"last_ts": "2026-12-04T20:55:00+00:00",
+"orders": [
+{
+"id": 5,
+"inst": "XLF",
+"side": "sell",
+"type": "stop",
+"price": 54.2388545735,
+"qty": 94.38257554808342,
+"eur": null,
+"tag": "sbx:stop",
+"placed": "2026-12-04T20:50:00+00:00"
+}
+],
+"order_seq": 5,
+"open_buy_fees": {
+"XLF": 0.6523073894805111
+}
+},
+"halted": false,
+"halt_reason": null
+}

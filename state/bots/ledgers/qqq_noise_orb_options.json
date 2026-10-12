@@ -1,0 +1,173 @@
+{
+"agent_id": "qqq_noise_orb_options",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 4490.974038370314,
+"USD": 550.6196729900169
+},
+"positions": {},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "fx",
+"ts": "2026-12-04T15:10:00+00:00",
+"from_ccy": "EUR",
+"to_ccy": "USD",
+"amount_from": 509.0259616296862,
+"amount_to": 551.3253,
+"rate": 1.0834236145019531,
+"fee_rate": 0.0003,
+"fee_eur": 0.15270778848883992,
+"reason": "FX for stock purchase",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-12-04T15:10:00+00:00",
+"inst": "QQQ:2026-12-07:P:654",
+"kind": "option",
+"qty": 1.0,
+"price": 5.5,
+"mid": 5.5,
+"ccy": "USD",
+"multiplier": 100.0,
+"fees": {
+"USD": 1.3253
+},
+"fees_eur": 1.2232519046663357,
+"spread_cost_eur": 0.0,
+"value_eur": 507.65000193653105,
+"eur_rate": 1.0834236145019531,
+"reason": "opt:buy P",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-04T20:45:00+00:00",
+"inst": "QQQ:2026-12-07:P:654",
+"kind": "option",
+"qty": -1.0,
+"price": 5.519449729900169,
+"mid": 5.550000190734863,
+"ccy": "USD",
+"multiplier": 100.0,
+"fees": {
+"USD": 1.3253
+},
+"fees_eur": 1.2235169789027547,
+"spread_cost_eur": 2.8204185878331396,
+"value_eur": 509.55560693677506,
+"eur_rate": 1.0831888914108276,
+"reason": "opt:sell time exit 15:45",
+"seq": 3
+}
+],
+"costs": {
+"fx": 0.15270778848883992,
+"commissions": 2.4467688835690904,
+"spread_slippage": 2.8204185878331396
+},
+"realized": [
+{
+"ts": "2026-12-04T20:45:00+00:00",
+"inst": "QQQ:2026-12-07:P:654",
+"qty": 1.0,
+"pnl": 1.9449729900168578,
+"ccy": "USD",
+"pnl_eur": 1.7955990921247142
+}
+],
+"meta": {
+"state": {
+"day": "2026-12-04",
+"traded": true,
+"log": [
+{
+"ts_utc": "2026-12-04T15:10:00+00:00",
+"ts_ny": "2026-12-04 10:10",
+"event": "signal",
+"right": "P",
+"contract": "QQQ:2026-12-07:P:654",
+"qty": 1,
+"price": 6.26,
+"qqq_close": 654.3,
+"or_high": 663.9,
+"or_low": 659.93,
+"atr": 12.321,
+"upper": 677.7871,
+"lower": 655.2005,
+"vwap": 659.5175,
+"detail": "limit at mid (last print 10:09)"
+},
+{
+"ts_utc": "2026-12-04T15:10:00+00:00",
+"ts_ny": "2026-12-04 10:10",
+"event": "buy",
+"right": "P",
+"contract": "QQQ:2026-12-07:P:654",
+"qty": 1,
+"price": 5.5,
+"qqq_close": 654.3,
+"or_high": 663.9,
+"or_low": 659.93,
+"atr": 12.321,
+"upper": 677.7871,
+"lower": 655.2005,
+"vwap": 659.5175,
+"detail": "fee EUR 1.22"
+},
+{
+"ts_utc": "2026-12-04T20:45:00+00:00",
+"ts_ny": "2026-12-04 15:45",
+"event": "exit signal",
+"right": "P",
+"contract": "QQQ:2026-12-07:P:654",
+"qty": "",
+"price": "",
+"qqq_close": 654.11,
+"or_high": "",
+"or_low": "",
+"atr": 12.321,
+"upper": "",
+"lower": "",
+"vwap": "",
+"detail": "time exit 15:45"
+},
+{
+"ts_utc": "2026-12-04T20:45:00+00:00",
+"ts_ny": "2026-12-04 15:45",
+"event": "sell",
+"right": "P",
+"contract": "QQQ:2026-12-07:P:654",
+"qty": 1.0,
+"price": 5.5194,
+"qqq_close": "",
+"or_high": "",
+"or_low": "",
+"atr": "",
+"upper": "",
+"lower": "",
+"vwap": "",
+"detail": "time exit 15:45; P&L EUR -0.65"
+}
+],
+"pending": null,
+"pos": null
+},
+"last_ts": "2026-12-04T20:59:00+00:00",
+"order_seq": 2,
+"orders": [],
+"open_buy_fees": {
+"QQQ:2026-12-07:P:654": 0.0
+}
+},
+"halted": false,
+"halt_reason": null
+}

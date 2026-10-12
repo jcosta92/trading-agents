@@ -1,0 +1,131 @@
+{
+"agent_id": "gekko_uo.SOL",
+"base": "EUR",
+"initial_capital": 5000.0,
+"cash": {
+"EUR": 32.57971936507947
+},
+"positions": {
+"SOL_SPOT": {
+"inst_id": "SOL_SPOT",
+"qty": 68.29707718128391,
+"avg_price": 62.75869599999999,
+"currency": "EUR",
+"multiplier": 1.0,
+"kind": "crypto_spot",
+"opened": "2026-12-03T06:00:00+00:00",
+"last_mark": 52.378
+}
+},
+"journal": [
+{
+"type": "deposit",
+"ts": "2026-10-12T17:00:00+00:00",
+"ccy": "EUR",
+"amount": 5000.0,
+"seq": 0
+},
+{
+"type": "trade",
+"ts": "2026-11-05T17:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 61.56155396136972,
+"price": 80.407327,
+"mid": 80.327,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 12.375
+},
+"fees_eur": 12.375,
+"spread_cost_eur": 4.945054945054756,
+"value_eur": 4950.0,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 1
+},
+{
+"type": "trade",
+"ts": "2026-11-23T14:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": -61.56155396136972,
+"price": 69.892038,
+"mid": 69.962,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.756656172017756
+},
+"fees_eur": 10.756656172017756,
+"spread_cost_eur": 4.306969438245585,
+"value_eur": 4302.662468807102,
+"eur_rate": 1.0,
+"reason": "sbx:exit (exit)",
+"seq": 2
+},
+{
+"type": "trade",
+"ts": "2026-12-03T06:00:00+00:00",
+"inst": "SOL_SPOT",
+"kind": "crypto_spot",
+"qty": 68.29707718128391,
+"price": 62.75869599999999,
+"mid": 62.696,
+"ccy": "EUR",
+"multiplier": 1.0,
+"fees": {
+"EUR": 10.715588761271833
+},
+"fees_eur": 10.715588761271833,
+"spread_cost_eur": 4.281953550957463,
+"value_eur": 4286.235504508733,
+"eur_rate": 1.0,
+"reason": "sbe:buy",
+"seq": 3
+}
+],
+"costs": {
+"commissions": 33.84724493328959,
+"spread_slippage": 13.533977934257805
+},
+"realized": [
+{
+"ts": "2026-11-23T14:00:00+00:00",
+"inst": "SOL_SPOT",
+"qty": 61.56155396136972,
+"pnl": -647.3375311928971,
+"ccy": "EUR",
+"pnl_eur": -647.3375311928971
+}
+],
+"meta": {
+"state": {
+"pos": {
+"SOL_SPOT": {
+"sig": {
+"sl_dist": null,
+"tp_dist": null,
+"sl_pct": null,
+"tp_pct": null,
+"trail_dist": null
+},
+"entry_px": 62.758696,
+"entry_ts": "2026-12-03T06:00:00+00:00",
+"hi": 65.461,
+"bars": 63,
+"hic": 64.501
+}
+}
+},
+"orders": [],
+"last_ts": "2026-12-05T20:00:00+00:00",
+"order_seq": 3,
+"open_buy_fees": {
+"SOL_SPOT": 10.715588761271833
+}
+},
+"halted": false,
+"halt_reason": null
+}
