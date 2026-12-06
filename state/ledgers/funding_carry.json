@@ -4,7 +4,7 @@
  "initial_capital": 1000.0,
  "cash": {
   "EUR": 503.6798747706815,
-  "USD": 5.330442061662296
+  "USD": 5.32991094526122
  },
  "positions": {
   "BTC_SPOT": {
@@ -15,7 +15,7 @@
    "multiplier": 1.0,
    "kind": "crypto_spot",
    "opened": "2026-10-21T00:18:04.444611+00:00",
-   "last_mark": 42793.850000000006
+   "last_mark": 42713.75
   },
   "BTC_PERP": {
    "inst_id": "BTC_PERP",
@@ -25,7 +25,7 @@
    "multiplier": 1.0,
    "kind": "perp",
    "opened": "2026-10-21T00:18:04.444611+00:00",
-   "last_mark": 46246.5
+   "last_mark": 46208.5
   }
  },
  "journal": [
@@ -11287,19 +11287,29 @@
    "amount_eur": -0.00024639077318715257,
    "rate": -8.61845833333e-07,
    "seq": 1123
+  },
+  {
+   "type": "funding",
+   "ts": "2026-12-06T23:07:07.512160+00:00",
+   "inst": "BTC_PERP",
+   "ccy": "USD",
+   "amount": -0.0005311164010762947,
+   "amount_eur": -0.0004906453082226349,
+   "rate": -1.717816666667e-06,
+   "seq": 1124
   }
  ],
  "costs": {
   "commissions": 1.4850526180682073,
   "spread_slippage": 0.2507528148136476,
-  "funding": -5.043179279392548
+  "funding": -5.042688634084325
  },
  "realized": [],
  "meta": {
   "splits_applied": {},
   "split_suspect": {},
   "funding_ts": {
-   "BTC_PERP": "2026-12-06T22:18:51.610692+00:00"
+   "BTC_PERP": "2026-12-06T23:07:07.512160+00:00"
   },
   "div_checked": {},
   "day_start": {
@@ -11338,7 +11348,7 @@
   "pending": [],
   "last_equity": {
    "date": "2026-12-06",
-   "equity": 1022.2986
+   "equity": 1021.9719
   },
   "entered": "2026-10-20",
   "perp_leverage": 0.793
