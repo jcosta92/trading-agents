@@ -2,9 +2,9 @@
 # --------------------------------------------------------------------------------------
 # Only sources that state their entry and exit rules, with the published defaults; nothing tuned, and
 # chosen before any of them was replayed. Long only: a short signal = exit to cash. Same costs as every
-# other family. The TASC systems run on daily candles, the articles' bar size. Crypto bots replay from
-# the common start (12 Oct 17:00 UTC). The US ETF bots cannot: Yahoo keeps 5-minute candles for about
-# 59 days, so they sit in cash until the first session still available (about 19 Oct) and trade from there.
+# other family. The TASC systems run on daily candles, the articles' bar size. All bots replay
+# from the common start (12 Oct 17:00 UTC). That is a Monday afternoon, so in the first week the One
+# Percent A Week bots take the price at the start as the week's open.
 # Code: src/quantdesk/bots/families/tasc.py
 
 families:

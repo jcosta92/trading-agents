@@ -46,9 +46,9 @@ all results cover the same window at the same size.)
   Risk-On, Risk-Off, or Caution; One Percent A Week, original and adaptive), 5 from Quantpedia (Bitcoin's 21:00-23:00
   UTC window, multi-timeframe MACD, pre-holiday drift, QQQ / Bitcoin rotation, gold / Bitcoin dual momentum) and 2
   crypto papers (intraday time-series momentum, prospect theory). Only sources that state their entry and exit rules;
-  the list was fixed before any replay and no family was dropped for its result. The 145 crypto bots replay from
-  12 Oct. **The 9 US ETF bots cover a shorter window:** Yahoo keeps 5-minute candles for about 59 days, so they hold
-  cash until about 19 Oct and should not be compared day for day with the rest.
+  the list was fixed before any replay and no family was dropped for its result. All of them replay
+  from 12 Oct like the rest. The test starts on a Monday afternoon, so in the first week the One Percent A Week bots
+  take the price at the start as the week's open.
 - **Final GitHub sweep (13 Oct).** 23 more families, rules read from each project's source file: Freqtrade's
   sample strategy, Strategy002, UniversalMACD, MultiRSI, VolatilitySystem, NostalgiaForInfinity V1, ichiV1 and
   Obelisk Ichimoku Slow; Gekko's RSI Bull/Bear, TSI and Ultimate Oscillator; Zenbot's trend_ema; Hummingbot's
