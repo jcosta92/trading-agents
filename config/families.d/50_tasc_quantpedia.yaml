@@ -1,0 +1,263 @@
+# TASC 2024-2026, QUANTPEDIA'S BITCOIN ARTICLES AND TWO CRYPTO PAPERS (added 16 Dec 2026)
+# --------------------------------------------------------------------------------------
+# Only sources that state their entry and exit rules, with the published defaults; nothing tuned, and
+# chosen before any of them was replayed. Long only: a short signal = exit to cash. Same costs as every
+# other family. The TASC systems run on daily candles, the articles' bar size. Crypto bots replay from
+# the common start (12 Oct 17:00 UTC). The US ETF bots cannot: Yahoo keeps 5-minute candles for about
+# 59 days, so they sit in cash until the first session still available (about 19 Oct) and trade from there.
+# Code: src/quantdesk/bots/families/tasc.py
+
+families:
+
+  # =========================================================================== TASC, daily candles, 8 coins
+  tasc_ultimate_channel:
+    group: ta
+    name: "Ultimate Channel trend with a channel stop (John Ehlers, TASC May 2024)"
+    source: "https://mesasoftware.com/papers/UltimateChannel.pdf"
+    rules: "Center = UltimateSmoother(20) of the close, channel = 1 x UltimateSmoother(20) of the true range. Long while the smoother rises; out when the close falls below the lower channel line."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_ultimate_channel
+    variants: crypto8
+
+  tasc_ultimate_bands:
+    group: ta
+    name: "Ultimate Bands trend with a band stop (John Ehlers, TASC May 2024)"
+    source: "https://mesasoftware.com/papers/UltimateChannel.pdf"
+    rules: "Center = UltimateSmoother(20), bands = 1 x the 20-bar RMS distance of the close from it. Long while the smoother rises; out when the close falls below the lower band."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_ultimate_bands
+    variants: crypto8
+
+  tasc_precision_trend:
+    group: ta
+    name: "Precision Trend Analysis (John Ehlers, TASC September 2024)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2024/09/TradersTips.html"
+    rules: "Trend = highpass(250) - highpass(40) of the close; buy when its one-bar change crosses above zero, sell when it crosses below (Wealth-Lab rules)."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_precision_trend
+    variants: crypto8
+
+  tasc_ultimate_oscillator:
+    group: ta
+    name: "Ehlers' Ultimate Oscillator zero line (TASC April 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/04/TradersTips.html"
+    rules: "Highpass(40) - highpass(20) divided by its 100-bar RMS; long above zero, out when it crosses below (Wealth-Lab rules). Not Larry Williams' oscillator of the same name."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_ultimate_oscillator
+    variants: crypto8
+
+  tasc_projected_ma:
+    group: ta
+    name: "Projected Moving Average turn (John Ehlers, TASC March 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/03/TradersTips.html"
+    rules: "PMA(30) = SMA + regression slope x 15; buy when it turns up, sell when it turns down (Wealth-Lab rules)."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_projected_ma
+    variants: crypto8
+
+  tasc_channel_slope:
+    group: ta
+    name: "Trading the Channel 1: regression slope (Perry Kaufman, TASC May 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/05/TradersTips.html"
+    rules: "Buy when the 40-bar regression slope turns positive, sell when it turns negative."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_channel_slope
+    variants: crypto8
+
+  tasc_channel_breakout:
+    group: ta
+    name: "Trading the Channel 2: channel breakout (Perry Kaufman, TASC May 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/05/TradersTips.html"
+    rules: "40-bar regression line plus / minus the window's furthest high / low from it, projected one bar forward (TradingView version); buy a close above the upper band, sell a close below the lower one."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_channel_breakout
+    variants: crypto8
+
+  tasc_channel_inside:
+    group: ta
+    name: "Trading the Channel 3: inside the channel (Perry Kaufman, TASC May 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/05/TradersTips.html"
+    rules: "While the 40-bar slope is positive, buy a close in the lowest 20% of the projected channel; sell in the top 20% or when the slope turns negative."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_channel_inside
+    variants: crypto8
+
+  tasc_cybernetic_dual_roc:
+    group: ta
+    name: "Dual rate-of-change system (John Ehlers, Making a Better Oscillator, TASC June 2025)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2025/06/TradersTips.html"
+    rules: "SuperSmoother(20) of the close through highpass(55) and highpass(156); long while the 2-bar changes of both are positive, out when either is negative."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_cybernetic_dual_roc
+    variants: crypto8
+
+  tasc_reversion_index:
+    group: ta
+    name: "The Reversion Index (John Ehlers, TASC January 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/01/TradersTips.html"
+    rules: "Net / absolute price change over 20 bars; buy when its SuperSmoother(4) crosses above its SuperSmoother(8), sell on the cross below."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_reversion_index
+    variants: crypto8
+
+  tasc_synthetic_osc:
+    group: ta
+    name: "A Synthetic Oscillator (John Ehlers, TASC April 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/04/TradersTips.html"
+    rules: "A sine wave driven by the measured dominant cycle (bounds 12-25 bars), Hann(12)-smoothed; buy when it turns up, sell when it turns down (Wealth-Lab strategy inputs)."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_synthetic_osc
+    variants: crypto8
+
+  tasc_autotune:
+    group: ta
+    name: "The AutoTune Filter (John Ehlers, TASC May 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/05/TradersTips.html"
+    rules: "Bandpass tuned to twice the lag of the lowest autocorrelation (TradeStation strategy inputs: window 26, bandwidth 0.22, threshold -0.22). Buy when its 2-bar change crosses above zero with the lowest autocorrelation below -0.22; sell on the source's short signal (cross below zero, same condition, highpass above zero)."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_autotune
+    variants: crypto8
+
+  tasc_adaptive_supersmoother:
+    group: ta
+    name: "Adaptive SuperSmoother (John Ehlers, TASC September 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/09/TradersTips.html"
+    rules: "A SuperSmoother(20) whose period shortens with the filter's own normalised speed (81-bar RMS); long while it is above the fixed SuperSmoother(20), out below."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_adaptive_supersmoother
+    variants: crypto8
+
+  tasc_adaptive_threshold:
+    group: ta
+    name: "RSI(2) with the Bufi Adaptive Threshold (Francesco Bufi, TASC October 2024)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2024/10/TradersTips.html"
+    rules: "Buy when RSI(2) < 84 x BAT, BAT = 8-bar regression slope / standard deviation, clamped to +-0.5; sell after 29 bars. The source's USD 1,600 stop per S&P futures contract has no crypto equivalent and is left out."
+    class: SignalBot
+    timeframe: 1d
+    signal: tasc_adaptive_threshold
+    variants: crypto8
+    risk: {time_stop: 29}
+
+  # =========================================================================== Bitcoin articles and papers
+  qp_crypto_evening:
+    group: crypto_research
+    name: "Overnight seasonality in Bitcoin: own 21:00-23:00 UTC (Quantpedia, Vojtko & Padysak 2022)"
+    source: "https://quantpedia.com/are-there-seasonal-intraday-or-overnight-anomalies-in-bitcoin/"
+    rules: "Buy at 21:00 UTC, sell at 23:00 UTC, every day. The source ignores costs; a round trip a day at Bitvavo fees costs about 0.5%."
+    class: SignalBot
+    timeframe: 1h
+    signal: qp_crypto_evening
+    variants: crypto8
+
+  qp_mtf_macd:
+    group: crypto_research
+    name: "Multi-timeframe MACD trend on Bitcoin, D1H1 STOP (Quantpedia, November 2025)"
+    source: "https://quantpedia.com/how-to-design-a-simple-multi-timeframe-trend-strategy-on-bitcoin/"
+    rules: "Buy when the hourly MACD (12, 26, 9) crosses above its signal while the last closed daily candle's MACD is above its signal; sell at the first hourly candle that closes below its open. The daily parameters are not stated; the same 12/26/9 are used."
+    class: SignalBot
+    timeframe: 1h
+    informative: [1d]
+    signal: qp_mtf_macd
+    variants: crypto8
+
+  qp_preholiday:
+    group: crypto_research
+    name: "Pre-holiday drift in Bitcoin with a 5-day-high filter (Quantpedia, September 2025)"
+    source: "https://quantpedia.com/surprisingly-profitable-pre-holiday-drift-signal-for-bitcoin/"
+    rules: "On the NYSE sessions from one before to one after each US federal holiday, buy a close above the previous 5 sessions' closes and sell at the next session's close. Daily candles close at 00:00 UTC, 3 hours after New York."
+    class: SignalBot
+    timeframe: 1d
+    signal: qp_preholiday
+    variants: crypto8
+
+  btc_intraday_tsmom:
+    group: crypto_research
+    name: "Bitcoin intraday time-series momentum (Shen, Urquhart & Wang 2022)"
+    source: "https://centaur.reading.ac.uk/100181"
+    rules: "Day = 17:00 to 17:00 New York time. Buy at 16:30 if the return from the previous 17:00 to 9:30 is positive and the 16:00-16:30 return is negative; sell at 17:00. The paper's combined rule, long side, 9:00 open."
+    class: SignalBot
+    timeframe: 15m
+    signal: btc_intraday_tsmom
+    variants: crypto8
+
+  crypto_prospect_theory:
+    group: crypto_research
+    name: "Prospect theory value in the crypto cross-section, lowest decile (Explaining cryptocurrency returns, Southampton)"
+    source: "https://eprints.soton.ac.uk/458065/"
+    rules: "Every Friday close, value each coin's last 52 weekly returns in excess of the market (equal-weighted here) with Tversky & Kahneman's 1992 parameters; hold the decile with the lowest value (2 of 18 coins) equally for a week."
+    class: WeightBot
+    timeframe: 1d
+    weights: crypto_prospect_theory
+    universe: crypto18
+    schedule: weekly
+    weekday: 5
+
+  # =========================================================================== US ETFs
+  qp_qqq_btc_rotation:
+    group: equity_research
+    name: "Silicon vs. Satoshi: QQQ / Bitcoin Donchian rotation (Quantpedia, July 2026)"
+    source: "https://quantpedia.com/silicon-vs-satoshi-tactical-asset-rotation-between-nasdaq-100-and-bitcoin/"
+    rules: "Daily: hold the first asset of the order (QQQ first, or Bitcoin first) that closes above its highest close of the previous n sessions, else cash; average of n = 10, 20, 30. Bitcoin through IBIT."
+    class: EtfWeightBot
+    weights: qp_qqq_btc_rotation
+    schedule: daily
+    params: {universe: [QQQ, IBIT]}
+    variants:
+      - {id: qqq_first, params: {order: [QQQ, IBIT]}}
+      - {id: btc_first, params: {order: [IBIT, QQQ]}}
+
+  qp_gold_btc_momentum:
+    group: equity_research
+    name: "Dual momentum between gold and Bitcoin (Quantpedia, May 2026)"
+    source: "https://quantpedia.com/dual-momentum-allocation-between-physical-gold-and-bitcoin-digital-gold/"
+    rules: "At Wednesday's close hold whichever of IBIT and GLD returned more over X weeks, if positive, else cash. Two versions: X = 8 weeks, and the average of 4, 8 and 12 weeks with each holding scaled to at most 20% volatility (12-week)."
+    class: EtfWeightBot
+    weights: qp_gold_btc_momentum
+    schedule: daily
+    params: {universe: [IBIT, GLD]}
+    variants:
+      - {id: 8w, params: {weeks: [8]}}
+      - {id: composite_vol20, params: {weeks: [4, 8, 12], vol_cap: 0.20}}
+
+  tasc_risk_on_off:
+    group: equity_research
+    name: "Risk-On, Risk-Off, or Caution (Di Prima & Baruffa, TASC July 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/07/TradersTips.html"
+    rules: "Last session of the week: SPY above its 200-day average, VIX below VIX3M, 100-day z-score of HYG/IEF above -2. All three: 100% SPY; two: 50%; fewer: cash. Traded at that close, not at Monday's open."
+    class: EtfWeightBot
+    weights: tasc_risk_on_off
+    schedule: weekly
+    params: {universe: [SPY], signal_tickers: [HYG, IEF, "^VIX", "^VIX3M"]}
+
+  tasc_one_percent_week:
+    group: equity_research
+    name: "One Percent A Week (Dion Kurczek, TASC March 2026)"
+    source: "https://traders.com/Documentation/FEEDbk_docs/2026/03/TradersTips.html"
+    rules: "Limit buy 1% under the week's first open, one trade a week. From the next session a limit sell 1% above the entry; once the price has been 0.5% under the entry, a limit sell at the entry instead; otherwise out at the week's last close. Published for TQQQ; UPRO is the robustness check."
+    class: OnePercentWeekBot
+    timeframe: 5m
+    params: {mode: dip}
+    variants: [TQQQ, UPRO]
+
+  tasc_one_percent_week_adaptive:
+    group: equity_research
+    name: "One Percent A Week, adaptive (Dion Kurczek, TASC June 2026)"
+    source: "https://in.tradingview.com/script/CSGmHoik-TASC-2026-06-One-Percent-A-Week-Adaptive/"
+    rules: "Buy the week's first open; stop -1.5%, target +7%. First close: gain above 0.3% raises the target to +8.2%, no gain cuts it to +2.5%. Second close: out if the first day made over 2% and the trade is now under 3%. Otherwise out at the week's last close. All equity per trade, like the other bots (the script uses 10%)."
+    class: OnePercentWeekBot
+    timeframe: 5m
+    params: {mode: adaptive}
+    variants: [TQQQ, UPRO]

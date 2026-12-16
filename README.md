@@ -9,7 +9,7 @@ The live dashboard, updated every 15 minutes. Also:
 [status table](https://github.com/jcosta92/trading-agents/blob/bot-state/reports/BOTS.md) ·
 [every fill](https://github.com/jcosta92/trading-agents/blob/bot-state/state/bots/fills.csv)
 
-## The bot test (from 12 Oct 2026, open-ended): 2,106 bots, 423 strategy families
+## The bot test (from 12 Oct 2026, open-ended): 2,260 bots, 447 strategy families
 
 **Benchmarks:** three buy-and-hold yardsticks, EUR 5,000 each bought at the start (12 Oct 17:05 UTC) and held, with
 the same costs: SPY (S&P 500), QQQ (Nasdaq-100) and VGK (European stocks). They are shown at the top of the dashboard's
@@ -39,6 +39,16 @@ all results cover the same window at the same size.)
   50 TradingView and classic technical systems in [`30_ta2.yaml`](config/families.d/30_ta2.yaml); 44 asset-allocation
   and research strategies in [`40_taa2.yaml`](config/families.d/40_taa2.yaml). These bots joined late, but their
   replay uses only candles and data that were public at each moment, so they cover the same window as the others.
+- **Added 16 Dec 2026** (24 families, 154 bots, [`50_tasc_quantpedia.yaml`](config/families.d/50_tasc_quantpedia.yaml)):
+  17 strategies from *Technical Analysis of Stocks & Commodities* 2024-2026 (John Ehlers' Ultimate Channel and Bands,
+  Precision Trend, Ultimate Oscillator, Projected Moving Average, dual rate of change, Reversion Index, Synthetic
+  Oscillator, AutoTune and Adaptive SuperSmoother; Kaufman's three channel systems; Bufi's adaptive RSI threshold;
+  Risk-On, Risk-Off, or Caution; One Percent A Week, original and adaptive), 5 from Quantpedia (Bitcoin's 21:00-23:00
+  UTC window, multi-timeframe MACD, pre-holiday drift, QQQ / Bitcoin rotation, gold / Bitcoin dual momentum) and 2
+  crypto papers (intraday time-series momentum, prospect theory). Only sources that state their entry and exit rules;
+  the list was fixed before any replay and no family was dropped for its result. The 145 crypto bots replay from
+  12 Oct. **The 9 US ETF bots cover a shorter window:** Yahoo keeps 5-minute candles for about 59 days, so they hold
+  cash until about 19 Oct and should not be compared day for day with the rest.
 - **Final GitHub sweep (13 Oct).** 23 more families, rules read from each project's source file: Freqtrade's
   sample strategy, Strategy002, UniversalMACD, MultiRSI, VolatilitySystem, NostalgiaForInfinity V1, ichiV1 and
   Obelisk Ichimoku Slow; Gekko's RSI Bull/Bear, TSI and Ultimate Oscillator; Zenbot's trend_ema; Hummingbot's
@@ -103,7 +113,7 @@ all results cover the same window at the same size.)
 - **Everything is free.** No paid API or subscription: public-repository GitHub Actions minutes, free market data
   (Bitvavo, Kraken, Yahoo, including Yahoo's delayed gold futures; the public MQL5 signal pages, Sonic RPC and
   eToro's published daily gains for the copy bots) and scheduled Claude tasks.
-- **Luck.** With ~1,100 bots, dozens will beat the market by chance. The dashboard shows a luck yardstick (how far the
+- **Luck.** With ~2,260 bots, dozens will beat the market by chance. The dashboard shows a luck yardstick (how far the
   best bot would sit above the average with no skill at all) and the reviews correct for multiple testing.
 - **No look-ahead.** Every signal and weight function is checked by `tests/test_families.py`: its value at a candle
   must be identical whether computed with or without the later candles.
@@ -113,7 +123,7 @@ all results cover the same window at the same size.)
   the two gold-futures families, which go long and short on margin; only their P&L and fees move cash).
 - **Where things are.** The bots' state, every fill (`state/bots/fills.csv`), the status table (`reports/BOTS.md`)
   and the dashboard pages live on the branch **`bot-state`**, which holds a single commit replaced every 15 minutes,
-  so ~1,100 ledgers do not bloat the repository. The GitHub Pages site loads the latest page from that branch:
+  so ~2,260 ledgers do not bloat the repository. The GitHub Pages site loads the latest page from that branch:
   `index.html` (live) and `preview.html` (the same bots replayed over the month before the test).
 - **Running it.** The `bots` workflow loops every 15 minutes for ~5h40m, then starts its next run (free for a public
   repository); a scheduled check restarts it if the chain ever breaks.
