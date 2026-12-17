@@ -214,3 +214,39 @@
 - funding_carry: equity 1028.8616 open=True decided=False fills=0 rejects=0 
 - vrp_spreads: equity 929.0488 open=False decided=False fills=0 rejects=0 
 - llm_news: equity 993.0885 open=False decided=False fills=0 rejects=0 
+===== 2026-12-17T08:18:38Z
+2026-12-17 08:18:41,311 WARNING quantdesk.data.crypto: funding history failed krakenfutures BTC/USD:USD: krakenfutures GET https://futures.kraken.com/derivatives/api/v3/instruments 503 Service Unavailable <html><body><h1>503 Service Unavailable</h1>
+No server is available to handle this request.
+</body></html>
+2026-12-17 08:18:50,472 WARNING quantdesk.data.crypto: funding history failed krakenfutures ETH/USD:USD: krakenfutures GET https://futures.kraken.com/derivatives/api/v3/instruments 503 Service Unavailable <html><body><h1>503 Service Unavailable</h1>
+No server is available to handle this request.
+</body></html>
+2026-12-17 08:18:57,729 WARNING quantdesk.data.crypto: funding history failed krakenfutures BTC/USD:USD: krakenfutures GET https://futures.kraken.com/derivatives/api/v3/instruments 503 Service Unavailable <html><body><h1>503 Service Unavailable</h1>
+No server is available to handle this request.
+</body></html>
+2026-12-17 08:18:58,549 WARNING quantdesk.data.crypto: ccxt quote failed krakenfutures BTC/USD:USD: krakenfutures GET https://futures.kraken.com/derivatives/api/v3/instruments 503 Service Unavailable <html><body><h1>503 Service Unavailable</h1>
+No server is available to handle this request.
+</body></html>
+{
+ "ts": "2026-12-17T08:18:39.046404+00:00",
+ "asof": "2026-12-16",
+ "errors": [],
+ "paper": {
+  "start": "2026-10-12T14:57:36.390767+00:00",
+  "end": "2026-11-12T14:57:36.390767+00:00",
+  "status": "finished",
+  "finished_at": "2026-11-12T15:07:58.383103+00:00"
+ },
+ "fx_eurusd": 1.0689470767974854,
+ "fx_source": "live"
+}
+- bench_sp500: equity 928.6032 open=False decided=False fills=0 rejects=0 
+- bench_btc: equity 572.1416 open=True decided=False fills=0 rejects=0 
+- trend_etf: equity 975.6859 open=False decided=False fills=0 rejects=0 
+- trend_etf_t212: equity 982.9312 open=False decided=False fills=0 rejects=0 
+- factor_equity: equity 922.1729 open=False decided=False fills=0 rejects=0 
+- crypto_trend: equity 1000.0 open=True decided=False fills=0 rejects=0 
+- rsi2_meanrev: equity 1002.2984 open=False decided=False fills=0 rejects=0 
+- funding_carry: equity 1028.7295 open=True decided=False fills=0 rejects=0 
+- vrp_spreads: equity 928.4161 open=False decided=False fills=0 rejects=0 
+- llm_news: equity 992.0365 open=False decided=False fills=0 rejects=0 
