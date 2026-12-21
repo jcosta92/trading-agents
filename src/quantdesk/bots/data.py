@@ -85,10 +85,10 @@ class CandleSource:
         return df[df.index >= since]
 
     def stocks(self, tickers: list[str], timeframe: str, since: pd.Timestamp, now: pd.Timestamp) -> dict[str, pd.DataFrame]:
-        """Intraday candles from Yahoo (5m history goes back ~60 days), regular session only."""
+        """Intraday candles from Yahoo (5m history goes back ~60 days, 1h two years), regular session only."""
         import yfinance as yf
         days = max(2, int((now - since).total_seconds() // 86400) + 2)
-        period = f"{min(days, 59)}d"
+        period = f"{min(days, 729 if timeframe == '1h' else 59)}d"     # Yahoo: 2 years of 1h, 60 days of 5m
         raw = yf.download(tickers, period=period, interval=timeframe, auto_adjust=False, prepost=False,
                           progress=False, threads=True, group_by="ticker", timeout=30)
         out = {}

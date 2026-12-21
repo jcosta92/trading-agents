@@ -61,6 +61,45 @@ class DataHub:
         self.fut_since: dict[tuple, pd.Timestamp] = {}
         self.used = getattr(source, "used", {})
 
+    def qm_daily(self, tickers: list[str]) -> dict[str, pd.DataFrame]:
+        """~15 months of daily candles of the Qullamaggie universe (about 1,500 stocks), fetched once a
+        day per loop job (kept in the job's cache) and shared by the variants."""
+        key = ("qm_daily", tuple(tickers))
+        if key not in self.mem:
+            path = self.cache / f"qm_daily_{self.now:%Y%m%d}.pkl" if self.cache else None
+            got = None
+            if path is not None and path.exists():
+                try:
+                    got = pd.read_pickle(path)
+                except Exception:
+                    got = None
+            if got is None:
+                got = self.source.stock_daily(tickers, 330, self.now)
+                got = {t: d for t, d in got.items() if d is not None and len(d)}
+                if len(got) < 0.8 * len(tickers):
+                    raise RuntimeError(f"daily candles for only {len(got)} of {len(tickers)} universe stocks")
+                if path is not None:
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    pd.to_pickle(got, path)
+            self.used["qullamaggie universe"] = f"yahoo daily, {len(got)} of {len(tickers)} stocks"
+            self.mem[key] = got
+        return self.mem[key]
+
+    def hourly(self, tickers: list[str], since: pd.Timestamp) -> dict[str, pd.DataFrame]:
+        """60-minute US candles (Yahoo keeps two years of them), fetched once per cycle per ticker."""
+        h = self.mem.setdefault("us_1h", {})
+        hs = self.mem.get("us_1h_since")
+        need = [t for t in tickers if t not in h]
+        if hs is not None and since < hs:
+            need = sorted(set(tickers) | set(h))
+        if need:
+            s = min(since, hs) if hs is not None else since
+            got = self.source.stocks(need, "1h", s, self.now)
+            for t in need:
+                h[t] = got.get(t, pd.DataFrame(columns=["open", "high", "low", "close", "volume"]))
+            self.mem["us_1h_since"] = s
+        return {t: h[t][h[t].index >= since] for t in tickers if t in h and len(h[t])}
+
     def mql5(self, signal_id: str, state: Path) -> dict:
         """A public MQL5 signal's balance/equity samples: fetched once per cycle and merged into the
         copy kept in the state (a failed fetch falls back to it)."""
@@ -354,6 +393,9 @@ def _inputs(bot, led, hub: DataHub, cfg, state, markets, now, t0, last, fx=None)
         df = hub.futures(iid, spec, bot.timeframe, first - pd.Timedelta(days=bot.history_days))
         bot.prepare(df)
         return {iid: df} if len(df) else {}
+    from .families.qullamaggie import QullamaggieBreakoutBot
+    if isinstance(bot, QullamaggieBreakoutBot):
+        return _qm_inputs(bot, led, hub, cfg, markets, now, t0, last)
     from .families.options_orb import QqqNoiseOrbOptionsBot
     if isinstance(bot, QqqNoiseOrbOptionsBot):
         return _qqq_options_inputs(bot, led, hub, cfg, state, markets, now, t0, last)
@@ -452,6 +494,38 @@ def _etf_inputs(bot: UsEtfBot, hub: DataHub, cfg, markets, now, t0, last) -> dic
     if bot.needs_daily or bot.spec.get("intraday_days"):
         bot.daily = hub.daily(tickers)
     return hub.intraday(tickers, since, bot.timeframe)
+
+
+QM_UNIVERSE = Path(__file__).resolve().parents[3] / "config" / "qullamaggie_universe.json"
+
+
+def _qm_inputs(bot, led, hub: DataHub, cfg, markets, now, t0, last) -> dict[str, pd.DataFrame]:
+    """Daily candles of the point-in-time S&P 1500 for the evening scans; 60-minute candles only of the
+    stocks the bot may trade in the sessions still to replay (setups of the evenings before them) and
+    of what it holds or has orders on."""
+    bot.sessions = _sessions(t0, now)
+    started = bot.sessions[bot.sessions["open"] <= now]
+    if started.empty or (last is not None and last >= started["close"].iloc[-1] - pd.Timedelta(minutes=30)):
+        return {}
+    universe = json.loads(QM_UNIVERSE.read_text())["tickers"]
+    daily = hub.qm_daily(universe)
+    key = ("qm_scan", json.dumps({k: v for k, v in bot.p.items() if k not in ("trail_ma",)}, sort_keys=True))
+    if key not in hub.mem:
+        from .families.qullamaggie import scan
+        hub.mem[key] = scan(daily, bot.p)
+    bot.daily, bot.setups = daily, hub.mem[key]
+    first = last if last is not None else t0
+    need = set(led.positions) | {o["inst"] for o in led.meta.get("orders", [])}
+    for day, row in started.iterrows():
+        if row["close"] > first:
+            need |= {x["ticker"] for x in bot.watch_for(day)}
+    bot.universe = sorted(need)
+    if not need:
+        return {}
+    for t in need:
+        _us_market(markets, cfg, t)
+    since = min(first, started["open"].iloc[-1]) - pd.Timedelta(days=4)
+    return hub.hourly(sorted(need), since)
 
 
 def _qqq_options_inputs(bot, led, hub: DataHub, cfg, state, markets, now, t0, last) -> dict[str, pd.DataFrame]:

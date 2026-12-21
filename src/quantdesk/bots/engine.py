@@ -105,10 +105,11 @@ class BotContext:
 
     def place(self, iid: str, side: str, type_: str, *, qty: float | None = None, eur: float | None = None,
               price: float | None = None, tag: str = "", reduce_only: bool = False, same_bar: bool = False,
-              impact: float = 0.0) -> dict:
+              impact: float = 0.0, expires: pd.Timestamp | None = None) -> dict:
         """reduce_only: may only shrink an open position (margin instruments). same_bar: placed from
         on_fill of a market order, the order also applies to the rest of the fill's candle. impact:
-        extra price impact of this order (fraction), on top of the market's spread and slippage."""
+        extra price impact of this order (fraction), on top of the market's spread and slippage.
+        expires: the order is dropped unfilled from any candle starting at or after this time."""
         assert side in ("buy", "sell") and type_ in ("market", "limit", "stop")
         if type_ != "market" and not (price and price > 0):
             raise ValueError(f"{type_} order needs a positive price")
@@ -122,6 +123,8 @@ class BotContext:
             o["same_bar"] = True
         if impact:
             o["impact"] = float(impact)
+        if expires is not None:
+            o["expires"] = pd.Timestamp(expires).isoformat()
         meta.setdefault("orders", []).append(o)
         return o
 
@@ -178,8 +181,9 @@ class BotEngine:
             bot.on_bar(ctx, bars)
             meta["last_ts"] = ts.isoformat()
             close_ts = ts + tf
-            if close_ts.minute == 0 and close_ts.hour % 4 == 0:      # equity snapshot every 4 hours
-                self.equity_rows.append({"ts": close_ts.isoformat(), "bot": bot.id,
+            mark = close_ts.floor("4h")
+            if mark > ts:                     # equity snapshot every 4 hours (on the candle that spans the mark)
+                self.equity_rows.append({"ts": mark.isoformat(), "bot": bot.id,
                                          "equity_eur": round(ledger.equity(self.fx), 4),
                                          "cash_eur": round(ledger.cash_eur(self.fx), 4),
                                          "n_positions": len(ledger.positions)})
@@ -187,6 +191,9 @@ class BotEngine:
     # ------------------------------------------------------------------ fills
     def _fill_orders(self, bot, ledger: Ledger, ctx: BotContext, iid: str, bar, ts: pd.Timestamp,
                      side: str | None = None) -> None:
+        if any(o.get("expires") for o in ledger.meta.get("orders", [])):
+            ledger.meta["orders"] = [o for o in ledger.meta["orders"]
+                                     if not (o.get("expires") and pd.Timestamp(o["expires"]) <= ts)]
         orders = [o for o in ledger.meta.get("orders", []) if o["inst"] == iid and pd.Timestamp(o["placed"]) < ts
                   and (side is None or o["side"] == side)]
         rank = {"market": 0, "stop": 1, "limit": 2}

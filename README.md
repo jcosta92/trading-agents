@@ -9,7 +9,7 @@ The live dashboard, updated every 15 minutes. Also:
 [status table](https://github.com/jcosta92/trading-agents/blob/bot-state/reports/BOTS.md) ·
 [every fill](https://github.com/jcosta92/trading-agents/blob/bot-state/state/bots/fills.csv)
 
-## The bot test (from 12 Oct 2026, open-ended): 2,260 bots, 447 strategy families
+## The bot test (from 12 Oct 2026, open-ended): 2,262 bots, 448 strategy families
 
 **Benchmarks:** three buy-and-hold yardsticks, EUR 5,000 each bought at the start (12 Oct 17:05 UTC) and held, with
 the same costs: SPY (S&P 500), QQQ (Nasdaq-100) and VGK (European stocks). They are shown at the top of the dashboard's
@@ -110,6 +110,19 @@ all results cover the same window at the same size.)
   option 1-minute candles from Yahoo (minutes replayed 20 minutes late, because option prints lag); QQQ's are kept
   in `state/bots/options/QQQ_1m.csv`. Every signal, buy and sell: `state/bots/options/qqq_noise_orb_options.csv`
   on `bot-state`. It cannot be replayed from 12 Oct: Yahoo keeps no option history that far back.
+- **Qullamaggie breakouts (21 Dec, replayed from 12 Oct).** Kristjan Kullamägi's breakout setup as he wrote it up
+  ([his blog](https://qullamaggie.com/my-3-timeless-setups-that-have-made-me-tens-of-millions/)), two bots that differ
+  only in the trailing average (`qullamaggie_breakout.ma10` / `.ma20`). Universe: the S&P 1500 as listed on
+  Wikipedia on 12 Oct, before the start ([`config/qullamaggie_universe.json`](config/qullamaggie_universe.json),
+  built by [`scripts/build_qm_universe.py`](scripts/build_qm_universe.py)), so stocks added to the indexes during
+  the test because they rose are not in it. Each evening: top 2% by 1-, 3- or 6-month return, a 30%+ move into a
+  high 2 weeks to 2 months old, an orderly base (pullback at most 25%, higher lows, tightening range) riding the
+  rising 10- and 20-day averages. Next day: buy stop at the 60-minute opening range high or the base's two-week
+  high, whichever is higher, stop at the low of the day (never wider than the ADR), 0.5% of equity at risk and at
+  most 20% in one stock; a third sold after three days with the stop moved to break even, the rest sold after the
+  first close below the 10- or 20-day average. 60-minute candles, not his 1- or 5-minute ones, because Yahoo keeps
+  5-minute data for only 60 days. Daily data for the ~1,500 stocks is fetched once a day; 60-minute candles only
+  for the stocks set up that evening.
 - **Everything is free.** No paid API or subscription: public-repository GitHub Actions minutes, free market data
   (Bitvavo, Kraken, Yahoo, including Yahoo's delayed gold futures; the public MQL5 signal pages, Sonic RPC and
   eToro's published daily gains for the copy bots) and scheduled Claude tasks.

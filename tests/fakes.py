@@ -111,7 +111,17 @@ class FamilySource:
         out = {}
         for t in tickers:
             intr, _ = self._stock(t)
-            out[t] = intr[(intr.index >= since) & (intr.index + TF["5m"] <= now)]
+            if timeframe == "1h":             # Yahoo's 60-minute candles start at 9:30 New York time
+                key = ("stock1h", t)
+                if key not in self._c:
+                    ny = intr.copy()
+                    ny.index = ny.index.tz_convert("America/New_York")
+                    h = ny.resample("1h", offset="30min").agg({"open": "first", "high": "max", "low": "min",
+                                                               "close": "last", "volume": "sum"}).dropna()
+                    h.index = h.index.tz_convert("UTC")
+                    self._c[key] = h
+                intr = self._c[key]
+            out[t] = intr[(intr.index >= since) & (intr.index + TF[timeframe] <= now)]
         return out
 
     def stock_daily(self, tickers, days, now):

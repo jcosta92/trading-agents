@@ -2254,3 +2254,16 @@ families:
       - {id: "smudliczek", params: {username: "smudliczek"}}
       - {id: "cphequities", params: {username: "cphequities"}}
       - {id: "jeppekirkbonde", params: {username: "jeppekirkbonde"}}
+
+  # =========================================================================== Qullamaggie (21 Dec 2026)
+  qullamaggie_breakout:
+    group: social
+    name: "Qullamaggie (Kristjan Kullamaegi) breakout: momentum leaders breaking out of tight bases"
+    source: "https://qullamaggie.com/my-3-timeless-setups-that-have-made-me-tens-of-millions/ (Kristjan Kullamaegi, Swedish trader known from Twitter and his streams)"
+    rules: "Universe: the S&P 1500 (S&P 500, 400 and 600 members) as listed on 12 Oct 2026, before the start (config/qullamaggie_universe.json), price >= USD 5, 20-day average dollar volume >= USD 20M. Each evening: the top 2% by 1-, 3- or 6-month return; a 30%+ move into a high set 10-42 trading days ago (2 weeks to 2 months); pullback from it at most 25%; higher lows and a tightening range in the last 5 days; close above the rising 20-day average with the 10-day above the 20-day. Next session: buy stop at the higher of the 60-minute opening range high and the last two weeks' high, that day only; stop at the low of the day, never wider than the 20-day ADR (no entry if the day's low is already further away). Risk 0.5% of equity per trade, at most 20% of equity per stock. After the third close sell a third and move the stop to break even; sell the rest at the next open after the first close below the 10-day (ma10) or 20-day (ma20) average. 60-minute candles because Yahoo keeps 5-minute data only 60 days and the test replays from 12 Oct. No market filter (the article gives none). US stock costs as the other stock bots."
+    class: QullamaggieBreakoutBot
+    timeframe: 1h
+    params: {top_pct: 0.02, min_move: 0.30, max_pullback: 0.25, min_base_days: 10, max_base_days: 42, pivot_days: 10, min_price: 5.0, min_dollar_volume: 20000000, risk: 0.005, max_weight: 0.20, trim_after_days: 3, trim_frac: 0.3333333}
+    variants:
+      - {id: "ma10", params: {trail_ma: 10}}
+      - {id: "ma20", params: {trail_ma: 20}}
