@@ -1,6 +1,6 @@
 # Paper run status
 
-Last update: 23 Dec 2026 23:08 UTC · status: **finished** · period: 2026-10-12 → 2026-11-12
+Last update: 24 Dec 2026 00:19 UTC · status: **finished** · period: 2026-10-12 → 2026-11-12
 
 | Agent | Equity | Return | vs benchmark | Max DD | Trading costs | Funding | Fills | Backtest gate |
 |---|---|---|---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Last update: 23 Dec 2026 23:08 UTC · status: **finished** · period: 2026-10-12
 | A2 Stock factor ranking + SMA(200) filter, ATR trailing stop (US large caps, IBKR) | €932.49 | -6.75% | -5.07% | -13.0% | €20.91 | €0.00 | 24 | FAIL (Sharpe at 2x costs <= 0) |
 | A3 Crypto breakout: Donchian 20/10 with 2N stop (BTC/ETH perps, Kraken EEA, 1x) | €1,000.00 | +0.00% | +40.49% | 0.0% | €0.00 | €0.00 | 0 | WEAK (DSR 0.00 < 0.95) |
 | A7 RSI(2) mean reversion on the S&P 500 UCITS ETF (Trading 212) | €1,002.30 | +0.23% | +1.91% | -1.6% | €3.41 | €0.00 | 4 | FAIL (Sharpe at 2x costs <= 0) |
-| A4 Funding carry: long spot / short perp when funding > 12%/yr (Bitvavo + Kraken) | €1,029.59 | +2.96% | +43.45% | -0.6% | €1.74 | −€5.37 | 2 | WEAK (DSR 0.00 < 0.95) |
+| A4 Funding carry: long spot / short perp when funding > 12%/yr (Bitvavo + Kraken) | €1,029.46 | +2.95% | +43.43% | -0.6% | €1.74 | −€5.36 | 2 | WEAK (DSR 0.00 < 0.95) |
 | A5 Put credit spreads on XSP: VIX filter, 50% take-profit, 2x stop (IBKR) | €929.11 | -7.09% | -5.41% | -11.4% | €72.17 | €0.00 | 4 | FAIL (Sharpe at 2x costs <= 0) |
 | A6 LLM news: Claude-labelled headlines, 7% stop / 10% target / 5-day exit (IBKR) | €1,034.91 | +3.49% | +5.17% | -10.1% | €10.56 | €0.00 | 21 | not backtested |
 
